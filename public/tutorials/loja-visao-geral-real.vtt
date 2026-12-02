@@ -1,0 +1,42 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+O Dashboard reúne os indicadores e atalhos para pedidos, produtos e configurações. Valores foram ocultados.
+
+2
+00:00:08.000 --> 00:00:16.000
+Em Pedidos, as abas organizam novos pedidos, preparo, prontos e entrega.
+
+3
+00:00:16.000 --> 00:00:24.000
+A aba Histórico fica na própria tela de Pedidos. Esta conta estava sem pedidos históricos.
+
+4
+00:00:24.000 --> 00:00:32.000
+Envios é o formulário para solicitar entregador em vendas fora do marketplace. Apresentamos a tela vazia, sem enviar solicitações.
+
+5
+00:00:32.000 --> 00:00:40.000
+Use Produtos para consultar os itens cadastrados. Novo item abre o formulário de cadastro.
+
+6
+00:00:40.000 --> 00:00:48.000
+O formulário oferece nome, descrição, tipo, preço, estoque, categoria, variações, complementos e imagem. Não salvamos itens.
+
+7
+00:00:48.000 --> 00:00:56.000
+O menu Config. abre os dados do estabelecimento, endereço, entrega, horários e imagens. Dados de cadastro ficaram fora do recorte.
+
+8
+00:00:56.000 --> 00:01:04.000
+Em Config., o bloco Localização exata da loja explica como confirmar o ponto de origem das rotas. Não alteramos a localização.
+
+9
+00:01:04.000 --> 00:01:12.000
+Em Config., encontre abertura, fechamento e dias da semana. O controle fora do horário existe; o fluxo completo de compra continua pendente de integração.
+
+10
+00:01:12.000 --> 00:01:20.000
+Suporte reúne os atendimentos da loja. Novo Ticket abre o formulário. Consulte os demais materiais da Central de Ajuda.
+

@@ -1,0 +1,13 @@
+{
+  "versionCode": 48,
+  "versionName": "1.0.48",
+  "web_source": "cidade-express-frontend-imagens-ia.zip",
+  "synced": [
+    "src/components/catalog/AdminProductImages.tsx",
+    "supabase/functions/admin-product-image/index.ts",
+    "supabase/functions/admin-product-image/batch.ts",
+    "supabase/migrations/20261126180744_product_image_batches.sql",
+    "supabase/config.toml"
+  ],
+  "validation": "Typecheck, build Vite e sincronização Capacitor Android aprovados."
+}

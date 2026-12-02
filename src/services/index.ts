@@ -1,0 +1,15 @@
+export type { Address, CreateAddressRequest } from './addressService';
+export { addressService, fetchAddressByCEP } from './addressService';
+export { userService } from './userService';
+export { supportService } from './supportService';
+export type { SupportTicket } from './supportService';
+export { companyService } from './companyService';
+export type { Company } from './companyService';
+export { authService } from './authService';
+export { orderService } from './orderService';
+export { productService } from './productService';
+export type { Product, ProductVariation, ProductAddon } from './productService';
+export { courierService } from './courierService';
+export { imageUploadService } from './imageUploadService';
+export { default as chatService } from './chatService';
+export type { ChatMessage } from './chatService';

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614884017334",
+    "project_id": "cidade-express-ca12e",
+    "storage_bucket": "cidade-express-ca12e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614884017334:android:bbe1b00bb9c923f6971217",
+        "android_client_info": {
+          "package_name": "cidade.express"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsNX-cQcvXlQ-8k-Pp9pyQ2dXODw_uzUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

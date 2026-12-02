@@ -1,0 +1,2 @@
+import { motion } from 'framer-motion';
+export default function BrandIntro(){return <div className="ce-brand-intro" role="status" aria-live="polite"><motion.div initial={{scale:.8,opacity:0}} animate={{scale:1,opacity:1}} transition={{duration:.5,type:'spring'}}><img src="/logo-public.svg" alt="Cidade Express"/></motion.div><div className="ce-brand-road"><motion.span animate={{x:['-50%','130%']}} transition={{duration:1.6,repeat:Infinity,ease:'easeInOut'}}/></div><p>Preparando sua experiência...</p></div>}

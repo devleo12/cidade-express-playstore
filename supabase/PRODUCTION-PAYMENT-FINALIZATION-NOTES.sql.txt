@@ -1,0 +1,6 @@
+-- Implemented in production 2026-11-12.
+-- For the exact production functions, see Supabase migrations history:
+-- ce_abacate_pix_finalization_fixed_fee_centralized_20261112.
+-- IMPORTANT: Do not run an older 10% finalization function during deploy.
+-- The expected payment total must be based on ce_abacate_commission_quotes.amount_cents
+-- for all centralized-no-split-v1 orders.

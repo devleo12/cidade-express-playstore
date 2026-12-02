@@ -1,0 +1,15 @@
+{
+  "versionCode": 47,
+  "versionName": "1.0.47",
+  "web_source": "cidade-express-frontend-imagens-ia.zip",
+  "synced": [
+    "src/pages/AdminStoreSupport.tsx",
+    "src/pages/OrderTracking.tsx",
+    "src/components/catalog/AdminProductImages.tsx",
+    "supabase/functions/admin-product-image/index.ts",
+    "supabase/functions/developer-portal/index.ts",
+    "supabase/functions/public-api/index.ts",
+    "supabase/migrations/20261116090000_developer_product_import_links.sql"
+  ],
+  "validation": "Comparacao byte a byte; npm ci indisponivel no ambiente; build e assinatura pendentes"
+}

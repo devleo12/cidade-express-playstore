@@ -1,0 +1,65 @@
+<svg width="480" height="180" viewBox="0 0 480 180" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Cidade Express</title>
+  <desc>Logo da plataforma Cidade Express — marketplace local com entrega rápida</desc>
+
+  <style>
+    .wm-bold {
+      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 52px;
+      font-weight: 700;
+      fill: #1A1A2E;
+      letter-spacing: -1px;
+    }
+    .wm-light {
+      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 52px;
+      font-weight: 400;
+      fill: #EF9F27;
+      letter-spacing: -1px;
+    }
+    .tagline {
+      font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 400;
+      fill: #6B7280;
+      letter-spacing: 3.5px;
+    }
+  </style>
+
+  <!-- Ícone: badge âmbar arredondado -->
+  <rect x="0" y="20" width="100" height="100" rx="22" fill="#EF9F27"/>
+
+  <!-- Moto entregadora (branco sobre âmbar) -->
+  <g transform="translate(6, 26)">
+    <!-- Roda traseira -->
+    <circle cx="20" cy="72" r="13" fill="none" stroke="white" stroke-width="4"/>
+    <circle cx="20" cy="72" r="5" fill="white"/>
+    <!-- Roda dianteira -->
+    <circle cx="72" cy="72" r="13" fill="none" stroke="white" stroke-width="4"/>
+    <circle cx="72" cy="72" r="5" fill="white"/>
+    <!-- Chassi -->
+    <path d="M20 72 L34 50 L52 50 L62 58 L72 58" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Guidão -->
+    <path d="M62 44 L72 44 L72 58" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+    <!-- Bloco motor -->
+    <path d="M34 50 L34 62 L52 62 L52 50" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Assento -->
+    <path d="M34 50 L45 42 L58 42 L62 50" fill="white"/>
+    <!-- Baú de entrega -->
+    <rect x="10" y="38" width="22" height="16" rx="3" fill="white"/>
+    <line x1="10" y1="44" x2="32" y2="44" stroke="#EF9F27" stroke-width="1.5"/>
+    <!-- Linhas de velocidade -->
+    <path d="M54 28 L62 20" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M63 28 L71 20" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+    <path d="M72 28 L80 20" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+  </g>
+
+  <!-- Wordmark: Cidade -->
+  <text x="120" y="88" class="wm-bold">Cidade</text>
+  <!-- Linha âmbar decorativa -->
+  <rect x="120" y="96" width="44" height="3" rx="1.5" fill="#EF9F27"/>
+  <!-- Wordmark: Express -->
+  <text x="120" y="138" class="wm-light">Express</text>
+  <!-- Tagline -->
+  <text x="121" y="160" class="tagline">MARKETPLACE LOCAL</text>
+</svg>

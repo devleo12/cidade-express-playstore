@@ -1,0 +1,1 @@
+alter table public.companies validate constraint ce_company_business_category_check;

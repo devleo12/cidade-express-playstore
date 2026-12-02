@@ -1,0 +1,422 @@
+{
+  "info": {
+    "name": "Cidade Express | API Pública Oficial",
+    "_postman_id": "dcac28c1-7a11-4987-9875-24e4a6d8a2a2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Coleção exclusiva da API pública Cidade Express. Todas as requisições usam https://api.cidadeexpress.com.br, com autenticação x-api-key: {{apiKey}}. Configure apiKey nas variáveis da coleção antes de usar."
+  },
+  "item": [
+    {
+      "name": "API Pública - Cidade Express",
+      "item": [
+        {
+          "name": "GET Loja",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/store",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}",
+                  "pm.test('HTTP esperado 200', () => pm.expect(pm.response.code).to.equal(200));"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "GET Produtos",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/products?limit=10&offset=0",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}",
+                  "pm.test('HTTP esperado 200', () => pm.expect(pm.response.code).to.equal(200));"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "POST Criar produto",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/products",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Teste API Cidade Express\",\n  \"price\": 29.9,\n  \"stock\": 12,\n  \"description\": \"Criado via Postman\",\n  \"category\": \"Testes\",\n  \"is_available\": true,\n  \"image_url\": \"https://exemplo.com.br/produto.jpg\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}",
+                  "pm.test('HTTP esperado 201', () => pm.expect(pm.response.code).to.equal(201));",
+                  "const id=result?.data?.id || result?.product?.id || result?.id; if(id)pm.environment.set('productId',id);"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "GET Produto por ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/products/{{productId}}",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}",
+                  "pm.test('HTTP esperado 200', () => pm.expect(pm.response.code).to.equal(200));"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "PUT Atualizar produto",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/products/{{productId}}",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Teste API Cidade Express atualizado\",\n  \"price\": 39.9,\n  \"stock\": 8,\n  \"description\": \"Atualização via PUT\",\n  \"category\": \"Testes\",\n  \"is_available\": true,\n  \"image_url\": \"https://exemplo.com.br/produto.jpg\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}",
+                  "pm.test('HTTP esperado 200', () => pm.expect(pm.response.code).to.equal(200));"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "PATCH Atualizar estoque",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/products/{{productId}}",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"stock\": 6\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}",
+                  "pm.test('HTTP esperado 200', () => pm.expect(pm.response.code).to.equal(200));"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "POST Importação em lote",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/products/import",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"source\": \"postman-homologacao\",\n  \"products\": [\n    {\n      \"external_id\": \"POSTMAN-001\",\n      \"name\": \"Produto externo A\",\n      \"price\": 15.5,\n      \"stock\": 7\n    },\n    {\n      \"external_id\": \"POSTMAN-002\",\n      \"name\": \"Produto externo B\",\n      \"price\": 20,\n      \"stock\": 3\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "GET Pedidos",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/orders?limit=10",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}",
+                  "pm.test('HTTP esperado 200', () => pm.expect(pm.response.code).to.equal(200));"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "GET Pedido por ID (preencher orderId)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/orders/{{orderId}}",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        },
+        {
+          "name": "DELETE Desativar produto (executar por último)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "x-api-key",
+                "value": "{{apiKey}}",
+                "type": "text"
+              }
+            ],
+            "url": "{{baseUrl}}/v1/products/{{productId}}",
+            "description": "Teste de integração Cidade Express. Use loja de homologação; requisições de escrita alteram dados.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP não é 5xx', () => pm.expect(pm.response.code).to.be.below(500));",
+                  "pm.test('Resposta em JSON', () => pm.expect(pm.response.headers.get('Content-Type') || '').to.include('json'));",
+                  "let result={}; try { result=pm.response.json(); } catch(e) {}",
+                  "pm.test('HTTP esperado 200', () => pm.expect(pm.response.code).to.equal(200));"
+                ]
+              }
+            }
+          ],
+          "description": "\nAutenticação: x-api-key: {{apiKey}}."
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://api.cidadeexpress.com.br",
+      "type": "string"
+    },
+    {
+      "key": "apiKey",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "productId",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "orderId",
+      "value": "",
+      "type": "string"
+    }
+  ]
+}

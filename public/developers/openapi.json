@@ -1,0 +1,343 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "API Cidade Express",
+    "version": "2026.11.16",
+    "description": "API de leitura e escrita de catalogo por loja. Pedidos continuam somente leitura."
+  },
+  "servers": [
+    {
+      "url": "https://api.cidadeexpress.com.br"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "CityKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-api-key"
+      }
+    },
+    "schemas": {
+      "ProductInput": {
+        "type": "object",
+        "required": [
+          "name",
+          "price"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "price": {
+            "type": "number",
+            "minimum": 0
+          },
+          "stock": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "category": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "image": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "is_available": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  },
+  "paths": {
+    "/v1/store": {
+      "get": {
+        "tags": [
+          "Vitrine"
+        ],
+        "summary": "Dados públicos da loja",
+        "operationId": "get_v1_store",
+        "responses": {
+          "200": {
+            "description": "Resposta JSON ou HTML conforme o endpoint"
+          },
+          "401": {
+            "description": "Não autenticado"
+          },
+          "403": {
+            "description": "Sem permissão"
+          },
+          "429": {
+            "description": "Limite de requisições excedido"
+          }
+        },
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "description": "Permissão: x-api-key. "
+      }
+    },
+    "/v1/orders/{id}": {
+      "get": {
+        "tags": [
+          "Pedidos"
+        ],
+        "summary": "Consultar pedido",
+        "operationId": "get_v1_orders_id",
+        "responses": {
+          "200": {
+            "description": "Resposta JSON ou HTML conforme o endpoint"
+          },
+          "401": {
+            "description": "Não autenticado"
+          },
+          "403": {
+            "description": "Sem permissão"
+          },
+          "429": {
+            "description": "Limite de requisições excedido"
+          }
+        },
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "description": "Permissão: x-api-key. "
+      }
+    },
+    "/v1/products": {
+      "get": {
+        "summary": "Listar produtos",
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Produtos"
+          }
+        }
+      },
+      "post": {
+        "summary": "Criar produto",
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Criado"
+          }
+        }
+      }
+    },
+    "/v1/products/{id}": {
+      "get": {
+        "summary": "Consultar produto",
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Sucesso"
+          },
+          "404": {
+            "description": "Nao encontrado"
+          }
+        }
+      },
+      "put": {
+        "summary": "Atualizar produto",
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Sucesso"
+          },
+          "404": {
+            "description": "Nao encontrado"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductInput"
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "summary": "Atualizar campos",
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Sucesso"
+          },
+          "404": {
+            "description": "Nao encontrado"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProductInput"
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Desativar produto",
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Sucesso"
+          },
+          "404": {
+            "description": "Nao encontrado"
+          }
+        }
+      }
+    },
+    "/v1/products/import": {
+      "post": {
+        "summary": "Importar ate 100 produtos externos por lote",
+        "security": [
+          {
+            "CityKey": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "products"
+                ],
+                "properties": {
+                  "source": {
+                    "type": "string"
+                  },
+                  "products": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "external_id",
+                        "name",
+                        "price"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Importacao concluida"
+          },
+          "207": {
+            "description": "Importacao parcial"
+          }
+        }
+      }
+    }
+  }
+}

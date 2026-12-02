@@ -1,0 +1,136 @@
+# Configuracao das Edge Functions.
+#
+# `verify_jwt = true` faz o gateway do Supabase recusar chamadas sem JWT valido
+# antes mesmo do codigo rodar (defesa em profundidade — o codigo tambem valida).
+# Webhooks de terceiros nao carregam JWT do Supabase e por isso ficam com
+# verify_jwt = false, mas validam token proprio dentro da funcao.
+
+[functions.lookup-cnpj]
+verify_jwt = true
+
+project_id = "cidade-express"
+
+[functions.asaas]
+verify_jwt = true
+
+[functions.create-payment]
+verify_jwt = true
+
+[functions.accept-delivery]
+verify_jwt = true
+
+[functions.complete-delivery]
+verify_jwt = true
+
+[functions.cancel-delivery]
+verify_jwt = true
+
+[functions.cancel-order]
+# The function authenticates the caller internally; OPTIONS must reach it.
+verify_jwt = false
+
+[functions.distribute-delivery]
+verify_jwt = true
+
+[functions.create-delivery-request]
+verify_jwt = true
+
+[functions.quote-delivery]
+# OPTIONS e erros de sessao precisam chegar ao handler para sempre receber CORS.
+# A funcao continua privada: requireUser valida o JWT dentro do codigo.
+verify_jwt = false
+
+[functions.financial-balance]
+verify_jwt = true
+
+[functions.reconcile-splits]
+verify_jwt = true
+
+[functions.city-liquidity]
+verify_jwt = true
+
+[functions.process-withdrawal]
+verify_jwt = true
+
+[functions.request-withdrawal]
+verify_jwt = true
+
+[functions.reconcile-withdrawal]
+verify_jwt = true
+
+[functions.manage-withdrawal]
+verify_jwt = true
+
+[functions.track-session]
+verify_jwt = true
+
+[functions.biometric-verify]
+verify_jwt = true
+
+[functions.send-push-notification]
+verify_jwt = true
+
+[functions.ce-ads-events]
+verify_jwt = true
+
+[functions.init-storage]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true
+
+# Webhook do Asaas: sem JWT do Supabase, valida ASAAS_WEBHOOK_TOKEN internamente.
+[functions.asaas-webhook]
+verify_jwt = false
+
+# Mecanismo de autorizacao de saques/splits do Asaas: token proprio no header.
+[functions.asaas-withdrawal-authorization]
+verify_jwt = false
+
+[functions.manage-access]
+verify_jwt = true
+
+# Operações internas do CRM: JWT do colaborador + permissão whatsapp.manage.
+[functions.whatsapp]
+verify_jwt = true
+
+# A Evolution API não possui JWT Supabase; esta função valida
+# EVOLUTION_WEBHOOK_SECRET em tempo constante antes de processar o evento.
+[functions.evolution-whatsapp-webhook]
+verify_jwt = false
+
+# Disparada apenas pelo cron interno; valida WHATSAPP_AUTOMATION_SECRET no corpo.
+[functions.whatsapp-automations]
+verify_jwt = false
+
+[functions.send-fcm-notification]
+verify_jwt = false # secured by CE_FCM_WEBHOOK_SECRET header
+
+# Portal privado: JWT da loja ou do Administrador Principal.
+[functions.developer-portal]
+verify_jwt = true
+
+# API externa: autenticação por chave ce_live_*, validada apenas como hash.
+[functions.public-api]
+verify_jwt = false
+
+# Worker interno: token de despacho forte ou JWT do Administrador Principal.
+[functions.developer-webhook-dispatch]
+verify_jwt = false
+
+# Callback externo protegido por state de uso único + PKCE. As demais ações
+# validam o JWT da loja dentro da função.
+[functions.integration-hub]
+verify_jwt = false
+
+[functions.media-upload]
+verify_jwt = false
+
+[functions.comzyra-subscription]
+verify_jwt = false
+
+[functions.comzyra-subscription-webhook]
+verify_jwt = false
+
+[functions.admin-product-image]
+verify_jwt = true

@@ -1,0 +1,2800 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "d045241ac257c73646fa9d9e084e70470b7a4c3af9065a1abcc0022e527719ef"
+    },
+    {
+      "path": "ASSINAR-ANDROID.cmd",
+      "sha256": "7811c1cdb38d5d426755bf781bea15f455dd07e8efd20f56882af0f70652453d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "68f2a9820822f8e452aa23331d0100c07d86b0650106aeea197026572c08487c"
+    },
+    {
+      "path": "SINCRONIZACAO-ANDROID-1.0.38.json",
+      "sha256": "46652774d5f46d9cbca0463d297c6c490212a7e9e36311b1d8eae9e1751b0eeb"
+    },
+    {
+      "path": "SINCRONIZACAO-ANDROID-1.0.47.json",
+      "sha256": "7790eb3e640b53c334f5878eeb0871bded22ee2ccc56676ab06e465e62201b81"
+    },
+    {
+      "path": "SINCRONIZACAO-ANDROID-1.0.48.json",
+      "sha256": "75af3bae82188714ad0b0e91837881da1190920b1e1ce264ca76eae1ed2030bb"
+    },
+    {
+      "path": "android/.gitignore",
+      "sha256": "065e4a92a240fe11a0ea230491ad9dabef143f5fd5a3e6884ad6f0395666a971"
+    },
+    {
+      "path": "android/.idea/.gitignore",
+      "sha256": "a9e54fc4f08bc97d82c04bd86ff37d3af84ba9ef4ad87fcfcb438dab622e8aaa"
+    },
+    {
+      "path": "android/.idea/AndroidProjectSystem.xml",
+      "sha256": "bcdc8749688b237f88ee6c20e6cc2e655a600e4ec9e69478f396783b383d48bc"
+    },
+    {
+      "path": "android/.idea/appInsightsSettings.xml",
+      "sha256": "e3469810c309003dde9471eb80374433b860543ab85aea6096b7c7ec5921f7e9"
+    },
+    {
+      "path": "android/.idea/compiler.xml",
+      "sha256": "f66612f3f9425a66cb8026dcde534ab28d45f43e18e5a6734177fe1a122e4203"
+    },
+    {
+      "path": "android/.idea/deploymentTargetSelector.xml",
+      "sha256": "9de16cd1dfdf036193a3806046960739739fa7823c8740359d6b3c43cc220c34"
+    },
+    {
+      "path": "android/.idea/migrations.xml",
+      "sha256": "b714eb426b7fda953cba49ad303ea7f2c575215359713eb4c79ae8534bc64306"
+    },
+    {
+      "path": "android/.idea/misc.xml",
+      "sha256": "48dd1af2f003a82760bd4118af02f44bd804a4330278aeee0f89bd8e18b2feb0"
+    },
+    {
+      "path": "android/app/.gitignore",
+      "sha256": "99c54e51ee601a60fbde8016b2cbf717483bc2e92773be86c9247d02a7fa6ea4"
+    },
+    {
+      "path": "android/app/build.gradle",
+      "sha256": "f84a785395192f04760754397ecced806292769f0b90a2385d9ed20557e144bb"
+    },
+    {
+      "path": "android/app/capacitor.build.gradle",
+      "sha256": "cc8fb5a9d5f2ae95b1affff73191e182a305f27b410f2f7c37d020837980116a"
+    },
+    {
+      "path": "android/app/google-services.json",
+      "sha256": "e723a6c9da140b50d68eecfcbcf4e85f31f5ba5798557dcdca981078c0fd2bbb"
+    },
+    {
+      "path": "android/app/proguard-rules.pro",
+      "sha256": "36869f9b509a4f2b446a1fdded4030d125dd524df14c0575cf7b1026e7dc1ea8"
+    },
+    {
+      "path": "android/app/src/androidTest/java/com/getcapacitor/myapp/ExampleInstrumentedTest.java",
+      "sha256": "2e96e70240add17f13fbbdab43ffc77499a9f3600684b812e714866e642f00f8"
+    },
+    {
+      "path": "android/app/src/main/AndroidManifest.xml",
+      "sha256": "5a7b79e32096af888e1d7f64dc6018900bd4c215c3cad0efd29fae83671c346e"
+    },
+    {
+      "path": "android/app/src/main/java/cidade/express/CidadeFirebaseMessagingService.java",
+      "sha256": "aaf445ee7bca3e0637253e8655f6d2b860863a7ab79520c9b6ca1fb8cdb231ed"
+    },
+    {
+      "path": "android/app/src/main/java/cidade/express/CidadeNotificationChannels.java",
+      "sha256": "1b18906750af3e1e0ebeb44e2a0425cb8ec89e64d6145fe7811eb964cc63db68"
+    },
+    {
+      "path": "android/app/src/main/java/cidade/express/FCMBridgePlugin.java",
+      "sha256": "f7b8f74a42f6db14fa93a67d4159850c84d600c8c883c7830f690696d97fd598"
+    },
+    {
+      "path": "android/app/src/main/java/cidade/express/MainActivity.java",
+      "sha256": "e4cafc6c405ef78c663b20d9f12029274284ffe995bf475cc84cea60215fdc83"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-land-hdpi/splash.png",
+      "sha256": "e49701ae3405078aa605f601a7e478127e1f25367428372fe95b045c8e3ef33f"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-land-mdpi/splash.png",
+      "sha256": "55703ac8c63ae9fa75ba9ca106b5df6bf95a0ffd18b3a85d0551a147676b626e"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-land-xhdpi/splash.png",
+      "sha256": "06bbd4ba66cbf6b191edaf57c4d2a9000eef12b5ce88dbae9a5304b2a381183a"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-land-xxhdpi/splash.png",
+      "sha256": "5a8475193292edb8e2ecb75e86b1b576a541ff478b1c153660a502db433a1632"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-land-xxxhdpi/splash.png",
+      "sha256": "ec6989d4f5191cff8581c63f6bebd5af88c82a3ee4ee084fd81b017ea5c947f5"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-port-hdpi/splash.png",
+      "sha256": "ec35df117b2476cb7642bf48f1a63a72b02e401994ad571c3d0238fa4981095a"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-port-mdpi/splash.png",
+      "sha256": "bfa2148bf173c7189751fa0d6382d2cc13fb08b19c4cc80d563ebc39f11fe307"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-port-xhdpi/splash.png",
+      "sha256": "afcbc6790f0c4033c5badc28ba5682b5739309c73cd2d8e4bdff181126accf74"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-port-xxhdpi/splash.png",
+      "sha256": "f93dbab695b792ca625b0349de6dfd9fdf7aadcbbb3e0d4e453bb2c7d2551f8f"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-port-xxxhdpi/splash.png",
+      "sha256": "57493f3bc030473962304e014521a4990c318a3e2f63e0acf42764ed65d7954a"
+    },
+    {
+      "path": "android/app/src/main/res/drawable-v24/ic_launcher_foreground.xml",
+      "sha256": "a8514094f754b099d3e55ce1d6e0b2de79db418b2eeacb0fc2a6bb0bfadef221"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_launcher_background.xml",
+      "sha256": "718ba51adf166bb55c3e9936bb8199a0148457f7f0191aaa2f37a94f3159d6ec"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/ic_notification.xml",
+      "sha256": "237e024e2265efa601bdede52602c48b70d960ab10da454f55d791074a8ed8d2"
+    },
+    {
+      "path": "android/app/src/main/res/drawable/splash.png",
+      "sha256": "55703ac8c63ae9fa75ba9ca106b5df6bf95a0ffd18b3a85d0551a147676b626e"
+    },
+    {
+      "path": "android/app/src/main/res/layout/activity_main.xml",
+      "sha256": "5d770feb791313b947020cbfc57e5c733c556dac5e9e49261a1190e527073253"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "9c3a7e0a6515c6e1a7ae834a9ae430311ebc3241f7b2e5e7f0460aa690709a7c"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "9c3a7e0a6515c6e1a7ae834a9ae430311ebc3241f7b2e5e7f0460aa690709a7c"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "sha256": "6e2235d5c7fb6d1782b8f3cf10a86ed7afd61c63f8affe872961fa160917b249"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+      "sha256": "0800b306e94e973ed6f1640e8ce908bf2ddf8a05d327e8239dc0d9f2829681de"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "sha256": "6e2235d5c7fb6d1782b8f3cf10a86ed7afd61c63f8affe872961fa160917b249"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "sha256": "f24b39c9055bb130cccfac43b2d3edb38708ba1e003cba65a6e32ac293b779c5"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+      "sha256": "09a870753758288a0f7aed77f57d4fcd0596d407847de1a80e91fbd25216438e"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "sha256": "f24b39c9055bb130cccfac43b2d3edb38708ba1e003cba65a6e32ac293b779c5"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "sha256": "26768152b5bfba0c7f48294fffebd833ba19bd9a5c49da4ea1c18203fd2fe55d"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+      "sha256": "658a188761826c94229674b9313b237ac604f02debca4af83201145fe5bf01b1"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "sha256": "26768152b5bfba0c7f48294fffebd833ba19bd9a5c49da4ea1c18203fd2fe55d"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "sha256": "b162b4d1ecbb7f65a99bcbb3caa0554cfb826ad1dd3f92d56a14e40d5ad7b9c7"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+      "sha256": "a7df7b47f1422859ae07d47b56305d2a5c58282c62b1159680b756bcf07bf418"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "sha256": "b162b4d1ecbb7f65a99bcbb3caa0554cfb826ad1dd3f92d56a14e40d5ad7b9c7"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "sha256": "1dfc43c6d97ec12b5096d2cf804aa13e5af91197d0c2c17826aae0e41b7d33c1"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "sha256": "94ca75049cceda4a746adca7e7a1cb38d63d3b920f1ee38b3a2d088fe0298f54"
+    },
+    {
+      "path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "sha256": "1dfc43c6d97ec12b5096d2cf804aa13e5af91197d0c2c17826aae0e41b7d33c1"
+    },
+    {
+      "path": "android/app/src/main/res/raw/ce_courier_delivery.ogg",
+      "sha256": "2524960f3dfc825c397b9b940056dda4b19821d832f90f1732132c9380b1ab37"
+    },
+    {
+      "path": "android/app/src/main/res/raw/ce_customer_notification.ogg",
+      "sha256": "5a81e8dfcf226d78c704c2c8e013ef4b64cb0ee0fc7ae40303cf1f9ae0b1b5c5"
+    },
+    {
+      "path": "android/app/src/main/res/raw/ce_store_message.ogg",
+      "sha256": "913771a5a1ef384f7b300111d846f073787dad5a7a44148c7f8965fb58eff012"
+    },
+    {
+      "path": "android/app/src/main/res/raw/ce_store_new_order.ogg",
+      "sha256": "70861320fee6cbd91b3dbe1613f75e32d8d27b55d696baca94ee4d2bbb77bba5"
+    },
+    {
+      "path": "android/app/src/main/res/raw/ce_store_order_cancelled.ogg",
+      "sha256": "aba5bde2b0b50b5248670c91d364652a8387ff0342fbe93e083303d5058031d4"
+    },
+    {
+      "path": "android/app/src/main/res/raw/ce_store_order_completed.ogg",
+      "sha256": "04c9648b3198cecbe43724bac15c6adb90a1f90d1a8132a8564050c9e2dc6119"
+    },
+    {
+      "path": "android/app/src/main/res/raw/ce_store_order_updated.ogg",
+      "sha256": "b612164c1931b6670b206b0f14f3ea73e0aa7547f56ff436565951e3e9dc54f2"
+    },
+    {
+      "path": "android/app/src/main/res/values/ic_launcher_background.xml",
+      "sha256": "69be21a4ff33c3fbdbd2f429de638004ab0130ad27634d232ff02316d171c27e"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings.xml",
+      "sha256": "00508261f258c928970f1220656980abed57a11266ce248aad4e7f1202e63451"
+    },
+    {
+      "path": "android/app/src/main/res/values/styles.xml",
+      "sha256": "18ebba36575e9461347ee67361b23caf095f158ee85dbefe1b83a4669ba5bd6c"
+    },
+    {
+      "path": "android/app/src/main/res/xml/file_paths.xml",
+      "sha256": "a46ed43ef65c90cb6778f4581decf3556e3f0055aad8f36d69dae16f9a0e99aa"
+    },
+    {
+      "path": "android/app/src/test/java/com/getcapacitor/myapp/ExampleUnitTest.java",
+      "sha256": "d4045ae8fac1f0807e6b24eb34e68409a9a235df9d1a3f896fb8c9a49424363d"
+    },
+    {
+      "path": "android/build.gradle",
+      "sha256": "921e725369513d1ad9933b42b8159d2fdf012f38babd1edf44274183ee77b0f6"
+    },
+    {
+      "path": "android/capacitor.settings.gradle",
+      "sha256": "ac9afc7e6a1ff0e7ae911326b6269c296bca58581c02756a3d9422a143fdd6a7"
+    },
+    {
+      "path": "android/gradle.properties",
+      "sha256": "77ddeaace7280211b133c9afaeb793511828eaea1693b4d5dc38194bdcbc691d"
+    },
+    {
+      "path": "android/gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "7d3a4ac4de1c32b59bc6a4eb8ecb8e612ccd0cf1ae1e99f66902da64df296172"
+    },
+    {
+      "path": "android/gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "2a1bd518b0500ce5789c43186c4500c1862347679846cd6a3236d234c0d3a375"
+    },
+    {
+      "path": "android/gradlew",
+      "sha256": "b187b4c52e749f5760afdd6fadc31b2a98ad35fb249bf0dff03b72650f320409"
+    },
+    {
+      "path": "android/gradlew.bat",
+      "sha256": "140801ec6f223c44fa02a3d2eb0e1275efaa8849f85f28b20bd9ac31c5e29469"
+    },
+    {
+      "path": "android/settings.gradle",
+      "sha256": "6ce098d15ebd69b44c4ecd786bca1bdc366340d2459b2af4d7bb0ab317aa9669"
+    },
+    {
+      "path": "android/variables.gradle",
+      "sha256": "83d502c9ed8fcf1dd4791482067abeedbebae49fafe9cd14a8a1f5891deb0d88"
+    },
+    {
+      "path": "assets/fonts/inter-400.ttf",
+      "sha256": "cc4e3581e2539b596fd93cab7252e7d40adf27d3f86f774da0ded8654fcdb79a"
+    },
+    {
+      "path": "assets/fonts/inter-700.ttf",
+      "sha256": "6be5d4a68feec637c807d413e6195370f3bcd28904b00d47645e31cc52f0b72a"
+    },
+    {
+      "path": "assets/fonts/inter-LICENSE.txt",
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+    },
+    {
+      "path": "assets/fonts/plus-jakarta-sans-700.ttf",
+      "sha256": "f037460163e3b90b1eab820b01f1061ee167252063186fd74f9129f1d713b963"
+    },
+    {
+      "path": "assets/fonts/plus-jakarta-sans-LICENSE.txt",
+      "sha256": "e07fd1167c2aaaa6fb965dd66e1e73b13c9c95b76b2d648b6e938780f30b37af"
+    },
+    {
+      "path": "capacitor.config.ts",
+      "sha256": "ed48116a8ba30ed08b75c84c969243c971183ac2bac6e38f52c6db9833a1b776"
+    },
+    {
+      "path": "components.json",
+      "sha256": "9820835141c54e5b5dfbb68b3c3790db73c9ebfb967884ae3fccd058d698a1a6"
+    },
+    {
+      "path": "eslint.config.js",
+      "sha256": "73dd934b5478e79c6ea5b02f5fc32665dd209e6ab74103d1c6383b87920e3890"
+    },
+    {
+      "path": "index.html",
+      "sha256": "51fa366115ab2ca437c0e9a97fa075a224cef629296ce776de2b050ca5eca0fb"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "510a18d723e475fc375a0f6816b0db076af0121e25108d1969aef586edaa31a7"
+    },
+    {
+      "path": "package.json",
+      "sha256": "e600c3de5869c6e83e6f0cb62c87de0e78201c859ed1c6b323e7eca1e0529478"
+    },
+    {
+      "path": "play-store/feature-graphic-1024x500.png",
+      "sha256": "de22f33f545dc8c2d02b9f3133018b7affc416e16c18593a3689b81c29cf2901"
+    },
+    {
+      "path": "play-store/icon-512.png",
+      "sha256": "c6e9cf3430730e93f4970d7984169f671d8ea226e694419e66b9f8fd95e8ca8e"
+    },
+    {
+      "path": "postcss.config.js",
+      "sha256": "4cae941be9bc3bee9a6905e47ea7a51aee216d587d34a8cc4ae48f78fd6d8159"
+    },
+    {
+      "path": "public/.htaccess",
+      "sha256": "5a3ec1bcd4a8a0532b8df52edec546571cfd845aaa7370840ba40fd55fd9a153"
+    },
+    {
+      "path": "public/apple-touch-icon.png",
+      "sha256": "c1d7ff4f089f088a5c0d880c5ac0d507ec218acf1f4ba63f0bdaefc98c75012a"
+    },
+    {
+      "path": "public/campaigns/almoco-desktop.webp",
+      "sha256": "66b7da9bcc72102b8182dc65c8d7f60d3617dfb771737a9baaac111acf555a94"
+    },
+    {
+      "path": "public/campaigns/almoco-mobile.webp",
+      "sha256": "ec0508e4e011c25e1dd96e6d245671d62a6328ab56e41c95d4bd10735a5ce674"
+    },
+    {
+      "path": "public/campaigns/almoco-square.webp",
+      "sha256": "c9298a951ad7608c718daf15e2d3296092fd6a8737d482656cd3afb90dbbf59d"
+    },
+    {
+      "path": "public/campaigns/lanche-desktop.webp",
+      "sha256": "6959b43e509a5f5dbf36da1aa6ef4d05d36edd3f0001e8aca116e26e2beefa2f"
+    },
+    {
+      "path": "public/campaigns/lanche-mobile.webp",
+      "sha256": "ee8a55beced4b2314739b52054dbdd099e5f8eaed7eba2daea45ea749c94aef2"
+    },
+    {
+      "path": "public/campaigns/lanche-square.webp",
+      "sha256": "7307a83db6a25ab40c80f99fe5e8564f755ab175e9d7fa8dfa8c8d64f5a803ca"
+    },
+    {
+      "path": "public/campaigns/mercado-desktop.webp",
+      "sha256": "4f281a42c5cb894ddcb62d828241eeac7fe0093a8cfe2126208abd229ce157bd"
+    },
+    {
+      "path": "public/campaigns/mercado-mobile.webp",
+      "sha256": "93287f9d8b6484c11da1ee423ed4dfde638bda5e728b8d3c296e06e5df941682"
+    },
+    {
+      "path": "public/campaigns/mercado-square.webp",
+      "sha256": "5a02364d09ea0c77f795ece99e73312534f95aa8116c3723dd0c7fd600e0fbbe"
+    },
+    {
+      "path": "public/config.js",
+      "sha256": "b8ba07c3c26724639090a63b722d3efafc13eed84fc658ee18c76a9eb5f26b32"
+    },
+    {
+      "path": "public/developers/index.html",
+      "sha256": "887e82656ab2d4b95fe7825bc9313482057d509c691c7d74a74d6d023f316a85"
+    },
+    {
+      "path": "public/developers/openapi.json",
+      "sha256": "72f83be71e6a6f704cfd541457b216a9fca9267eb54e21de7f855f04189a61dc"
+    },
+    {
+      "path": "public/developers/postman-collection.json",
+      "sha256": "4f7a7518eaf462b36230fb7c673a343c85cb5a674bb59b0efe5e340ec16789ed"
+    },
+    {
+      "path": "public/documentos/catalogo.json",
+      "sha256": "07c029e602af6a0ae76c840565a2cfa998b59a14cd2726717732dea8b623a7a4"
+    },
+    {
+      "path": "public/documentos/cidade-express-apresentacao.pdf",
+      "sha256": "287322ebdc512be1ac6e10d8b2c043ca5bf9ccc43ac5829f29159731d393af1c"
+    },
+    {
+      "path": "public/documentos/cidade-express-guia-cliente.pdf",
+      "sha256": "3f718e7789bced9823cda79f214f3cf4cb8aa90a25c82320b3e33bcf1535ff5d"
+    },
+    {
+      "path": "public/documentos/cidade-express-guia-entregador.pdf",
+      "sha256": "e37553d89ef6bb71ae0d072a8b2b7d51992156de12eb86ac6888b244ce5a129e"
+    },
+    {
+      "path": "public/documentos/cidade-express-primeiros-passos.pdf",
+      "sha256": "2c00c23c2d529f1bd68d4e89747e4601b9834faf67c1e6aba1c89e31444e9776"
+    },
+    {
+      "path": "public/documentos/cidade-express-taxas-servicos.pdf",
+      "sha256": "e5c4ca4e14a4c3231558fbf17faeb5635c3aed1c8b64fd2b21578ee5cd52988b"
+    },
+    {
+      "path": "public/documentos/politica-de-privacidade.pdf",
+      "sha256": "b4fef94c0ef95f53a0f12d7a95a97f102bcd8862f5ee4f8be35d98a513d7a36f"
+    },
+    {
+      "path": "public/documentos/termos-de-adesao-lojista.pdf",
+      "sha256": "5f46a8dc271444c078e699bda1d0191e759fe5b21609f1aa33d1301009519e07"
+    },
+    {
+      "path": "public/documentos/termos-de-uso.pdf",
+      "sha256": "434d601afe2d6db4813559d2ce6d93b038a61bee0f8c5c6e4dc9373e4c18e932"
+    },
+    {
+      "path": "public/favicon-32x32.png",
+      "sha256": "adacbd7241fc8b1267b0bea31ceaccbf093cb4b3cac7070a4f0c22cfa83cea3f"
+    },
+    {
+      "path": "public/favicon.ico",
+      "sha256": "daeb255d4e492879aac40794e398e41b15f7a75ae4bb48ea863cfb3866d55b0c"
+    },
+    {
+      "path": "public/favicon.svg",
+      "sha256": "9aed52413a453bdde735c08389af1d1a4c8fc94675ccbb70400eb107ff7ae2a5"
+    },
+    {
+      "path": "public/icon-192.png",
+      "sha256": "a35b58e882609fb338b1f05f5c61d96a0a968c3e5e12de93a9e08698ba536e75"
+    },
+    {
+      "path": "public/icon-512.png",
+      "sha256": "c6e9cf3430730e93f4970d7984169f671d8ea226e694419e66b9f8fd95e8ca8e"
+    },
+    {
+      "path": "public/logo-public.svg",
+      "sha256": "490c94e4bd5b7c089e149751ed4bfabbd9ad6be4a8226a652c4d98b28f754fbd"
+    },
+    {
+      "path": "public/logo.svg",
+      "sha256": "490c94e4bd5b7c089e149751ed4bfabbd9ad6be4a8226a652c4d98b28f754fbd"
+    },
+    {
+      "path": "public/manifest.json",
+      "sha256": "e50f5811b95a01e62ec533616ccbf52724985e89afba6d9e76fc3f614747d2d8"
+    },
+    {
+      "path": "public/notification-sounds/courier-delivery.mp3",
+      "sha256": "36c5b1e843e80e08b3d940923b0ab6d029ac2ec1a717d597a41a35eacad8ed58"
+    },
+    {
+      "path": "public/notification-sounds/customer-notification.mp3",
+      "sha256": "b50c82bd2b3328634619c67527115794146803cb3e48a3d4ceafa6a460066037"
+    },
+    {
+      "path": "public/notification-sounds/store-message.mp3",
+      "sha256": "ad6f1269a6f79e3e092b2e86e6c685c528b5b9f53cf05b770a9a9ea2248e32c2"
+    },
+    {
+      "path": "public/notification-sounds/store-new-order.mp3",
+      "sha256": "88054bccc4b643a7752c6ef12e284ee322c6082032ea5f1141743ae1f5406909"
+    },
+    {
+      "path": "public/notification-sounds/store-order-cancelled.mp3",
+      "sha256": "8ec82cefa6425f3eebd37a5e0576b24c408084b9a0e9d8737db088167190bc23"
+    },
+    {
+      "path": "public/notification-sounds/store-order-completed.mp3",
+      "sha256": "f0045107583ae9971e962a7259a97519fba893347328caca8ce2c50845bf452f"
+    },
+    {
+      "path": "public/notification-sounds/store-order-updated.mp3",
+      "sha256": "a67d34da1a8d0bb3108559765fabbd9fc39fbc03945b3fb279735fd8a1bcb46b"
+    },
+    {
+      "path": "public/placeholder.svg",
+      "sha256": "64badf7aabda0b9630b87020ffb6095cb858ccbcf66b355c2aa08b1063954d3b"
+    },
+    {
+      "path": "public/robots.txt",
+      "sha256": "a3d27b3ca5ce32341fa9f96f01169b521b1657c05d1860c45d1e53a6258e9e8b"
+    },
+    {
+      "path": "public/tutorials/cliente-acompanhar.mp4",
+      "sha256": "4e2ac6aeecaf30bf858bf8c1b9a98d93de4d4c2102236da82400162f21c23014"
+    },
+    {
+      "path": "public/tutorials/cliente-acompanhar.vtt",
+      "sha256": "ac0b2e81c95af580346f26a90653f3dbb14a585e48030094187b5713a598004e"
+    },
+    {
+      "path": "public/tutorials/cliente-acompanhar.webp",
+      "sha256": "a1ac10e3279725ec3f30886607971e243bb8a60d5880e5a051309f4087043ffc"
+    },
+    {
+      "path": "public/tutorials/cliente-avaliar.mp4",
+      "sha256": "8d03eddc1662afd1c82122009e36851151ccc54e5144414fc2f4db2ada27874a"
+    },
+    {
+      "path": "public/tutorials/cliente-avaliar.vtt",
+      "sha256": "ac22ac24d2da72599863eca094436b3648a5a1a265e2663532e7526d32001a06"
+    },
+    {
+      "path": "public/tutorials/cliente-avaliar.webp",
+      "sha256": "0bf18c95761db37f7a38ed7a1d6e582e1c50e3c3bd37ef13fdab5a9cf21a0096"
+    },
+    {
+      "path": "public/tutorials/cliente-busca-catalogo-real.mp4",
+      "sha256": "abb04b6cd96ee5d7e4522425abd8b1a0380b2b93e2997ebf1cb12e97aad107b5"
+    },
+    {
+      "path": "public/tutorials/cliente-busca-catalogo-real.vtt",
+      "sha256": "a25c2a5bb12c31f0a059689fcdf4f1577dd7b18c4a3bcb9c4247b3d0afb11523"
+    },
+    {
+      "path": "public/tutorials/cliente-busca-catalogo-real.webp",
+      "sha256": "129b863210963162674fd1ff676723b0e18ff7e608a792ce4cfa21333b73719b"
+    },
+    {
+      "path": "public/tutorials/cliente-buscar-lojas.mp4",
+      "sha256": "32dea5b8596026991a4c62585f1e7fe80ce44fcbd00032b332c861244c6714eb"
+    },
+    {
+      "path": "public/tutorials/cliente-buscar-lojas.vtt",
+      "sha256": "c24134d1a2ca0930131009e77b5f9165f93c5be4d4525b765892d90059d5fa05"
+    },
+    {
+      "path": "public/tutorials/cliente-buscar-lojas.webp",
+      "sha256": "dfcef626d8061b1bda964239322dbb3859ab1e3dcaa5493251becb291545443d"
+    },
+    {
+      "path": "public/tutorials/cliente-comprar.mp4",
+      "sha256": "37fba2bb827e0694350b17796c5cb6fdd5acc3df5257b064152c57d8cc68296c"
+    },
+    {
+      "path": "public/tutorials/cliente-comprar.vtt",
+      "sha256": "355c8a17b3a62973bd67c123c9e27fae608b5bff881a4998d91b7c9f04e1d77e"
+    },
+    {
+      "path": "public/tutorials/cliente-comprar.webp",
+      "sha256": "e4d03b4138b2f1c428a9a8b890e91316aee10bc67da3280cda4b812ba5709c6a"
+    },
+    {
+      "path": "public/tutorials/cliente-pagar.mp4",
+      "sha256": "85421fb56782faea42d6a0a76aefcccd98292a7fa71470bb04c72c7b520d3a0a"
+    },
+    {
+      "path": "public/tutorials/cliente-pagar.vtt",
+      "sha256": "38bef652a72e9de489926acfc673f059808e090dd3f02deeeaaf098e7c4eab33"
+    },
+    {
+      "path": "public/tutorials/cliente-pagar.webp",
+      "sha256": "3c8ba5c6d9f754731d89bd8320a71615bc041e80898b1c8b01b60e61cdae327c"
+    },
+    {
+      "path": "public/tutorials/cliente-perfil-ajuda-real.mp4",
+      "sha256": "58fcf5e76de23a126269d97a231aa05ba71b87c8c4f0054f12cea194f3f5ba8f"
+    },
+    {
+      "path": "public/tutorials/cliente-perfil-ajuda-real.vtt",
+      "sha256": "f944699bd9b17ca67fe85ce2d02a4aceea07addf045c4caa49002b4a9f34e514"
+    },
+    {
+      "path": "public/tutorials/cliente-perfil-ajuda-real.webp",
+      "sha256": "5e43c34e0d9c4ce4531a80b84d9e546a8b24f317672e0878e5573bc041b38531"
+    },
+    {
+      "path": "public/tutorials/cliente-perfil.mp4",
+      "sha256": "8c1c7fc0bbe76a959592984d64b220ea0a6c26a5c7b9956fac36393276c6d30f"
+    },
+    {
+      "path": "public/tutorials/cliente-perfil.vtt",
+      "sha256": "921042338ef58543534cff2ae5352caf9e42d6702f491b934e87a30a3199201e"
+    },
+    {
+      "path": "public/tutorials/cliente-perfil.webp",
+      "sha256": "41988c6e747e8e9923bfe5c61b2c72516bc5ee476d3ec6562f60efeb144c4c2c"
+    },
+    {
+      "path": "public/tutorials/cliente-primeiros-passos.mp4",
+      "sha256": "712beb3a30b0a5513dd7ae23253b9e0a5489fc3cf5962f99b9e6d7b4ba2d4a6c"
+    },
+    {
+      "path": "public/tutorials/cliente-primeiros-passos.vtt",
+      "sha256": "af531ef019a97d5a6771ad4233eab797ee165a786e6acf28fd6d9f0e63157292"
+    },
+    {
+      "path": "public/tutorials/cliente-primeiros-passos.webp",
+      "sha256": "c2eed737239fc7fb8efc309288c6f55d5107685d54975ede39a10a3ba4b615ff"
+    },
+    {
+      "path": "public/tutorials/cliente-suporte.mp4",
+      "sha256": "87ff49afbf1aaf28a0a2f3d695eb2baae61fe7a67babda33f961b724031e017d"
+    },
+    {
+      "path": "public/tutorials/cliente-suporte.vtt",
+      "sha256": "f3bc1a5101dd44d7a359533a0cda2d46862943eb7f8f60f4e04ef6c278f87409"
+    },
+    {
+      "path": "public/tutorials/cliente-suporte.webp",
+      "sha256": "3b8895a9d9edda5e021a2e9bbd63daf2a062eeef79570dd3184992fb500cea35"
+    },
+    {
+      "path": "public/tutorials/cliente-visao-geral-real.mp4",
+      "sha256": "4b8887727e0f4ea792fb04d94328f4c44b776eab558431a557e6c5d50df067de"
+    },
+    {
+      "path": "public/tutorials/cliente-visao-geral-real.vtt",
+      "sha256": "2769260f424d50205fee6c7752068b8ef7224b69bd70c942eef5ed195441ef1b"
+    },
+    {
+      "path": "public/tutorials/cliente-visao-geral-real.webp",
+      "sha256": "9d2dcc59afd0b4b19de2f6cbe6f1f97f0e4f3059f884698dbee3c2fa4a0e62c5"
+    },
+    {
+      "path": "public/tutorials/entregador-cadastro.mp4",
+      "sha256": "77de52fd283ac73a0cbb445d7befaff4d94da4975b68269f3cd683eb44759889"
+    },
+    {
+      "path": "public/tutorials/entregador-cadastro.vtt",
+      "sha256": "bb1602975d676b127b1d3a4f254c63030bee5e81e4f9b54ded6a92845c633835"
+    },
+    {
+      "path": "public/tutorials/entregador-cadastro.webp",
+      "sha256": "681f87aaee4a67672dd13a355160c0d50d3d9fa8bc434c319994c63a6b4768d0"
+    },
+    {
+      "path": "public/tutorials/entregador-entregas-real.mp4",
+      "sha256": "8ff7908a2c415dabce60d6e5e773ee385887c6adf24520dac36594bf25a7444a"
+    },
+    {
+      "path": "public/tutorials/entregador-entregas-real.vtt",
+      "sha256": "6f2c82790ae94001d510d528bc2fe4be0740d256703fea928bfed66376f06150"
+    },
+    {
+      "path": "public/tutorials/entregador-entregas-real.webp",
+      "sha256": "afea1e183e6fe51e19005a31eb68ecaa8bdba42c38840e26a9f4291eeaca6a79"
+    },
+    {
+      "path": "public/tutorials/entregador-entregas.mp4",
+      "sha256": "0ad7970a985eb8e4cedfca3ba82cb8c6cb339dff098030cbbfc6306a55308fc3"
+    },
+    {
+      "path": "public/tutorials/entregador-entregas.vtt",
+      "sha256": "c8b68e25426747e8bfcd7e6acc820c34109276ecbfc3a73ad703ed94a0d29407"
+    },
+    {
+      "path": "public/tutorials/entregador-entregas.webp",
+      "sha256": "a9d7a8c71ab50df41bc95ed5c046719f8b2f32ab130bc265681ff465c49ff14d"
+    },
+    {
+      "path": "public/tutorials/entregador-fluxo.mp4",
+      "sha256": "b9478f43f170d204b47da032c01797629725f54682e5cf6af3068c25d2b2ba6e"
+    },
+    {
+      "path": "public/tutorials/entregador-fluxo.vtt",
+      "sha256": "97fdad3e4485fb78f534526e49ad4a684fb7236ccba88d070a081a425ebba504"
+    },
+    {
+      "path": "public/tutorials/entregador-fluxo.webp",
+      "sha256": "32fb3b1bf7871f1c4842f26777991108caf8d3383d462ba82aadceea7b8931f5"
+    },
+    {
+      "path": "public/tutorials/entregador-ganhos.mp4",
+      "sha256": "7c8de8f47f9a2bf451ebec12d69afde0819910c7eb6cdf80c86ab86d8d67552f"
+    },
+    {
+      "path": "public/tutorials/entregador-ganhos.vtt",
+      "sha256": "3a580efa71c9d2551fbc6085f1453b2a501cb3969576c14282c932b1104a12b5"
+    },
+    {
+      "path": "public/tutorials/entregador-ganhos.webp",
+      "sha256": "d8c150e869e6814055abccfe5d044b4509b332dd5328729a685785437dcad140"
+    },
+    {
+      "path": "public/tutorials/entregador-localizacao.mp4",
+      "sha256": "f9b68fedb3beb062721e8e91ce22efcc0dfe712dcdd8fff9b119aa3388367421"
+    },
+    {
+      "path": "public/tutorials/entregador-localizacao.vtt",
+      "sha256": "efe87baffe29c97e10d59412b51a84fb724b6ed63dae0cf6f61cd62c355b658a"
+    },
+    {
+      "path": "public/tutorials/entregador-localizacao.webp",
+      "sha256": "cf28f4acc92098d7e66d4f7ab9d67082d390f376f7913308b83983dab9dae7e3"
+    },
+    {
+      "path": "public/tutorials/entregador-painel.mp4",
+      "sha256": "ced8a3ac47df7af0795f8b27ad648a6721b0fe44922aaefed781242ade2bc0c9"
+    },
+    {
+      "path": "public/tutorials/entregador-painel.vtt",
+      "sha256": "51ccac0f69df06a698d9d3a17b915c6f5871faa7be2a0d841b6556db847499d9"
+    },
+    {
+      "path": "public/tutorials/entregador-painel.webp",
+      "sha256": "f8fb68608e395efe3a317e8b4d706802bcb57b024194e588991d4b1c3549310f"
+    },
+    {
+      "path": "public/tutorials/entregador-perfil-ajuda-real.mp4",
+      "sha256": "f6291c556ccfc6fdc11fe603048146a61396e654756bb595044f277fb1f51a55"
+    },
+    {
+      "path": "public/tutorials/entregador-perfil-ajuda-real.vtt",
+      "sha256": "ba0f72494259d7f83de76b060d7422c6e6638c23b09d620a4987a3094a12f890"
+    },
+    {
+      "path": "public/tutorials/entregador-perfil-ajuda-real.webp",
+      "sha256": "6fe0deabb3f6412d4d5dcb1d2761efe41340f70c75da795becca1dbd16b9f027"
+    },
+    {
+      "path": "public/tutorials/entregador-saques.mp4",
+      "sha256": "7a4baeb1376b046a7ad79d844d791106574f1a60d20296f6ed37372d52d242cc"
+    },
+    {
+      "path": "public/tutorials/entregador-saques.vtt",
+      "sha256": "fe36762268a110e6e9559fe3017f890b1fa89192df97ccc7059023cc3eff59d1"
+    },
+    {
+      "path": "public/tutorials/entregador-saques.webp",
+      "sha256": "23024b131d5712cb049f8227c29cda01e73d21d822f6c405e31d4bcc99f364b1"
+    },
+    {
+      "path": "public/tutorials/entregador-suporte.mp4",
+      "sha256": "a58485e2095504d0fdb7bec7fa0f520abc7895321266b97455475ecea6b0fc06"
+    },
+    {
+      "path": "public/tutorials/entregador-suporte.vtt",
+      "sha256": "51c0ba803e0e823c96964326dc65cd475c1dc2c2b864480d5a39faffd6e9222a"
+    },
+    {
+      "path": "public/tutorials/entregador-suporte.webp",
+      "sha256": "689a6df8b3c1562567419b82d23dd4629303f81b2890c4dd0cd9a8aa60a9ec1a"
+    },
+    {
+      "path": "public/tutorials/entregador-visao-geral-real.mp4",
+      "sha256": "680615be7147f66927b7cde6c4081623c526c514db7b5f77d9c3f991df998964"
+    },
+    {
+      "path": "public/tutorials/entregador-visao-geral-real.vtt",
+      "sha256": "56dea8add0876f8fe662e7246bcb51cd5859036fb3268bb295db65673f15b28e"
+    },
+    {
+      "path": "public/tutorials/entregador-visao-geral-real.webp",
+      "sha256": "98824fad6f4d827d43302ca35b4cbaabf9f349f9c641697c990da6e154de9d06"
+    },
+    {
+      "path": "public/tutorials/loja-carteira.mp4",
+      "sha256": "d4fdc03f700410eeafc6439015c75606fbaa36a7afeb9843ec4c6ce1e8eec2df"
+    },
+    {
+      "path": "public/tutorials/loja-carteira.vtt",
+      "sha256": "f401139364c2f1cafc2eef2f72ec7892b4dd81d72b32c29af46524d4fb0c1d61"
+    },
+    {
+      "path": "public/tutorials/loja-carteira.webp",
+      "sha256": "1d362dc3e2d280890b1b9f2a4653246625794b3508a13625474b557b610466f0"
+    },
+    {
+      "path": "public/tutorials/loja-configuracoes-real.mp4",
+      "sha256": "722c966c286ffd6ede36279a501c5107d030fd4724732acc64a207940ff270fa"
+    },
+    {
+      "path": "public/tutorials/loja-configuracoes-real.vtt",
+      "sha256": "1d0aba248bab9940bf0452474c0842082d65d33bb385c400e89289a4323efcd7"
+    },
+    {
+      "path": "public/tutorials/loja-configuracoes-real.webp",
+      "sha256": "7b9593c9396e979e732e6686035c60726f4af15874d6c47496d27239745cfddf"
+    },
+    {
+      "path": "public/tutorials/loja-configuracoes.mp4",
+      "sha256": "eb80a340f603b0165f935fbd948f266df117fac47f894557344d317d281f10ef"
+    },
+    {
+      "path": "public/tutorials/loja-configuracoes.vtt",
+      "sha256": "53bb9d8cea989d35257b1204f56cd993fe349a0d800fa9f6f987f01db7f65a2f"
+    },
+    {
+      "path": "public/tutorials/loja-configuracoes.webp",
+      "sha256": "b18d919d9a85d64af7041a775ef58a38113a21e8c5e88ab1093941847fe54968"
+    },
+    {
+      "path": "public/tutorials/loja-dashboard.mp4",
+      "sha256": "9adfe80ea6c44686847a07e95ac365899c3167e917dde2ddaddbc210b3eb31e0"
+    },
+    {
+      "path": "public/tutorials/loja-dashboard.vtt",
+      "sha256": "550af8f340475ae28a62bbb45f77388e1660d4654fff30ecc3abb74e5d63ff60"
+    },
+    {
+      "path": "public/tutorials/loja-dashboard.webp",
+      "sha256": "6fb9ab33925e6698543e54841e21231c4a8b822299e419ee3a74b9c33b0aed6a"
+    },
+    {
+      "path": "public/tutorials/loja-envios.mp4",
+      "sha256": "45df5398e55be01b30c1ed48afca952dd602a7b3ab4e59fb0c186b3aa6fe9706"
+    },
+    {
+      "path": "public/tutorials/loja-envios.vtt",
+      "sha256": "c5a86c472d98359d583df12ab6431f1fab7573615fc4175c066c13937eada166"
+    },
+    {
+      "path": "public/tutorials/loja-envios.webp",
+      "sha256": "8e1265624ae3c078b8dc8c1639b2d1422ae2ee62b2498627984a2b479b8dbd9e"
+    },
+    {
+      "path": "public/tutorials/loja-horarios.mp4",
+      "sha256": "74f649a03c73692d55fc28d040740bcdfb4f0e7936c72359d6386597c9d11be3"
+    },
+    {
+      "path": "public/tutorials/loja-horarios.vtt",
+      "sha256": "8e1501a88a48ce1ef8242903b36d784ad9481ef0aeba254d16861ce0c28efe0a"
+    },
+    {
+      "path": "public/tutorials/loja-horarios.webp",
+      "sha256": "e7d224015357742635a698d5fb189956068c7f5ebbc8114bc516eb151b6abd74"
+    },
+    {
+      "path": "public/tutorials/loja-operacao.mp4",
+      "sha256": "9b3fb6bb8ec6b3b46b9ba94a17101933cf6bf79370625071cd07e5586a7ae0c9"
+    },
+    {
+      "path": "public/tutorials/loja-operacao.vtt",
+      "sha256": "7b1e3624d82fc25f8868a06c78fede66c9c93a4d13a633f997519d826e699d01"
+    },
+    {
+      "path": "public/tutorials/loja-operacao.webp",
+      "sha256": "03ed81e7bde476b0748ca999e2b9e0b45f9578d1b0376eeb4f0031f638ff18c6"
+    },
+    {
+      "path": "public/tutorials/loja-pedidos-envios-real.mp4",
+      "sha256": "4e23917b670f93cabf42decb830336ccb84912c1e112122557082cad7efa86ef"
+    },
+    {
+      "path": "public/tutorials/loja-pedidos-envios-real.vtt",
+      "sha256": "50fc7e628341a8cf475764a8d5380776ae26cce811c8f7fc408a4ec37a6e30d0"
+    },
+    {
+      "path": "public/tutorials/loja-pedidos-envios-real.webp",
+      "sha256": "8c86d917a53daa7f4e25d5bd097e5b672e2965075b79ae558ea5d4c8254e6850"
+    },
+    {
+      "path": "public/tutorials/loja-pedidos.mp4",
+      "sha256": "5f2d02839240482cc42960a76802c3a598bc5a2ad0f001ee9701a8b4de793f36"
+    },
+    {
+      "path": "public/tutorials/loja-pedidos.vtt",
+      "sha256": "3b433b7832f4a1fa0e5116d041d7b79f8262f6f5539f194318aba52e357b0bd4"
+    },
+    {
+      "path": "public/tutorials/loja-pedidos.webp",
+      "sha256": "c8480e3b18440031e81288d364a6d3636adf5e23a1addff50478204547d8af79"
+    },
+    {
+      "path": "public/tutorials/loja-produtos-real.mp4",
+      "sha256": "00371444c33b953987faacff0879125b54ed131f9c5ee9105770da170b6930ec"
+    },
+    {
+      "path": "public/tutorials/loja-produtos-real.vtt",
+      "sha256": "e800f05294555bf55df0acfc3d958e85237f21030104e3ff842bc87de66a3d3b"
+    },
+    {
+      "path": "public/tutorials/loja-produtos-real.webp",
+      "sha256": "e114588677ec8695a8d5a6ca396bc62bb275d079f2a3bbab5759e0c673ee1b14"
+    },
+    {
+      "path": "public/tutorials/loja-produtos.mp4",
+      "sha256": "0fadec2e50b5d50a8282375c334aba4a3c6114a0675ebfc692ba33a0f1ba160f"
+    },
+    {
+      "path": "public/tutorials/loja-produtos.vtt",
+      "sha256": "e9479618d56dfbddd21f705bf62a7d0f28ce90bb03bf9c63591b0b5921c70549"
+    },
+    {
+      "path": "public/tutorials/loja-produtos.webp",
+      "sha256": "1ef4ccde934c0c8fa161b7906aac3164de7718072e14f5e342193cb21cb066e0"
+    },
+    {
+      "path": "public/tutorials/loja-suporte.mp4",
+      "sha256": "d9abd4fa396693a7a3d0a7a090c6688a67a448baf7cd84bb1659dd964ff90860"
+    },
+    {
+      "path": "public/tutorials/loja-suporte.vtt",
+      "sha256": "b037dfecaff60e32025f8b282b1d08bc9b4895ba6eaef13bd682b7abcc1d888a"
+    },
+    {
+      "path": "public/tutorials/loja-suporte.webp",
+      "sha256": "94ea80c17abd11f63fd167a361e102a682b405eb8e975800b1d41df26bd571fa"
+    },
+    {
+      "path": "public/tutorials/loja-visao-geral-real.mp4",
+      "sha256": "a36ec98f296a2fc80e2c21b5746b75b7f8bb3ca5c5530d8ed9d12d211b3c45bb"
+    },
+    {
+      "path": "public/tutorials/loja-visao-geral-real.vtt",
+      "sha256": "b146e9aa0e1ca97d19d2c805a1eee7598e1be1ac71b2aed64263df3c4a03f762"
+    },
+    {
+      "path": "public/tutorials/loja-visao-geral-real.webp",
+      "sha256": "fe91e2d538ee542bb9d681b8528f65723699f8fe8e6048b0c3b7c2a6b2048e2a"
+    },
+    {
+      "path": "public/tutorials/publico-acesso.mp4",
+      "sha256": "666eaa0c8a1935e75c65e619b162a14dc08c636312e4293549dba33b69806bf1"
+    },
+    {
+      "path": "public/tutorials/publico-acesso.vtt",
+      "sha256": "a589cf803e94e4a89b96d8756a04f2980c6e24122528d41c9589486187087f33"
+    },
+    {
+      "path": "public/tutorials/publico-acesso.webp",
+      "sha256": "aa99ccfec4a9f1f0322274d2c5832e6cfc312ee10006c77fb63a7409e4e61d0e"
+    },
+    {
+      "path": "public/tutorials/publico-explorar.mp4",
+      "sha256": "0b5258f58a6182aaee24d5f72ce682b8b5b423ed3473efbb1c1587b385b107a5"
+    },
+    {
+      "path": "public/tutorials/publico-explorar.vtt",
+      "sha256": "429ecec9b39b9b17b57297284a9a518d940cdc3d416eada982dca44a687291f1"
+    },
+    {
+      "path": "public/tutorials/publico-explorar.webp",
+      "sha256": "c47e44a8311246e983ed2f113791efbcb28e08881581e61dd931ee54be9093eb"
+    },
+    {
+      "path": "requirements-documents.txt",
+      "sha256": "aff9e2a7514ab38c61169ff48cd7e414e424068c9216e3a9e277318c38a8dac8"
+    },
+    {
+      "path": "resources/icon-foreground.svg",
+      "sha256": "ae7977e3a025b7f525ef33a8d03f26d5b2f867fa7e1c84d477770eeac6bdcd95"
+    },
+    {
+      "path": "resources/splash.svg",
+      "sha256": "d87a73324189c6cf9d09dbe075c440db300df667b9c349de53a229b72040a74f"
+    },
+    {
+      "path": "resources/store-feature.svg",
+      "sha256": "8590b372a261dadd3787ce089fd6b0dd162b789b277c4b0e5328b346f11206b4"
+    },
+    {
+      "path": "scripts/generate-android-assets.mjs",
+      "sha256": "fee472a01d007ac85e62532a055cf1d06a0b5ff66984a0eb8526e51ab88a4073"
+    },
+    {
+      "path": "src/App.tsx",
+      "sha256": "c4a9995acd1a27d7a263d163ed9de7e45db3d8c31c66aec87e58061f81e7745e"
+    },
+    {
+      "path": "src/assets/cidade-express-oficial.svg",
+      "sha256": "490c94e4bd5b7c089e149751ed4bfabbd9ad6be4a8226a652c4d98b28f754fbd"
+    },
+    {
+      "path": "src/components/AbacatePaySubaccountCard.tsx",
+      "sha256": "2a293731369c19497143f049c50823bbf9e8091f32714a40d289ebfed01a6e35"
+    },
+    {
+      "path": "src/components/AccountDeletionDialog.tsx",
+      "sha256": "081f17a8d680ab20bcd61fd8ad82861190ba353bdc6744aa85d69e1b75753d36"
+    },
+    {
+      "path": "src/components/AppLayout.tsx",
+      "sha256": "8d1e540fed83b4cd0e870346f1f8f36f14797428c7de5a9c26b1c0da9a5b6530"
+    },
+    {
+      "path": "src/components/AsaasSubaccountWizard.tsx",
+      "sha256": "282ed46a7545e7ae8731217b657aae6bb5401df90f81b9a30301c2ec9891ea04"
+    },
+    {
+      "path": "src/components/AvatarUpload.tsx",
+      "sha256": "d9ac016ac8b7e841575cd9b6b62c808a7bb611e97263e05ed43162a7e40867a9"
+    },
+    {
+      "path": "src/components/BrandLoading.tsx",
+      "sha256": "01f36fc6b074795cfe63ae250e1e1a93eb2a8282857540cf1da35b0068e54324"
+    },
+    {
+      "path": "src/components/BusinessCategorySelect.tsx",
+      "sha256": "7f27790475a53f28d1ab81f144cb032422de762ba33bf86a03273db2371b67be"
+    },
+    {
+      "path": "src/components/BusinessHoursEditor.tsx",
+      "sha256": "00d7fadb5a009403a2267b27a1664edf56496408a2da98940fb0f543523b7114"
+    },
+    {
+      "path": "src/components/CityStateSelect.tsx",
+      "sha256": "a2b3c97c23ec5e7a024efad34ed5e98376bab606c2c3c40123b70f33b2bda704"
+    },
+    {
+      "path": "src/components/CitySwitcher.tsx",
+      "sha256": "5dbc90da84b1ce3dee9c3906f5af040e208142d415133112d61807eef2d6e102"
+    },
+    {
+      "path": "src/components/ConversationAttachment.tsx",
+      "sha256": "701af1c4229df23f2995368f6dd7b63d53b40802aaabe8a9f9953b748a4ec153"
+    },
+    {
+      "path": "src/components/CookieConsent.tsx",
+      "sha256": "e13765b1da9929b169da6576a18c3ddfff90555fa6e0e900186842c545d3ae29"
+    },
+    {
+      "path": "src/components/CourierActiveDeliveryCard.tsx",
+      "sha256": "debd3ff4546f272be24c43dfc2a021ddbc16ae8cac6b8d7a2e9534ecc8d1f0df"
+    },
+    {
+      "path": "src/components/CourierLocationPublisher.tsx",
+      "sha256": "96b634e24142cfdc726704aec227773baa15732160b018979c621eb72b85b6a4"
+    },
+    {
+      "path": "src/components/CourierRouteTracking.tsx",
+      "sha256": "9ed3e06811d7ccf555321909bfe673e0b7d2fe38365bbad805f87929944a61d3"
+    },
+    {
+      "path": "src/components/DeliveryMap.tsx",
+      "sha256": "7e65fe6a3a1df2bdaa854ae351037b51ca5e054764c4883a56122709dd41ec9a"
+    },
+    {
+      "path": "src/components/ErrorBoundary.tsx",
+      "sha256": "6de2212cbbfc91119223220bf87d5a402528f9dfcb087cd75207081baaad4323"
+    },
+    {
+      "path": "src/components/LegalPageLayout.tsx",
+      "sha256": "89bcacfdb602fe1118e84bf9acf2513c9046f79290980d418b4390899d371355"
+    },
+    {
+      "path": "src/components/LegalPdfDocument.tsx",
+      "sha256": "a764e1f5d44adff47116a49cdee651dab6849e20c5cd01f336509582889f9e44"
+    },
+    {
+      "path": "src/components/Logo.tsx",
+      "sha256": "775f8e5304b2d3d32968f0fdc5df3adff9fbf6d0a41319ce00b9d7136e9a61d9"
+    },
+    {
+      "path": "src/components/NavigationScroll.tsx",
+      "sha256": "7739af4154d20657b418416e7521a94e3d2f3c5f729ef7ea4bda7d3bdf202d03"
+    },
+    {
+      "path": "src/components/NotificationBell.tsx",
+      "sha256": "983d50a974e65497d041d1d087010fe237ca4780cddc53e25e6902000ed4e6bb"
+    },
+    {
+      "path": "src/components/OrderChat.tsx",
+      "sha256": "3ca7aac5cb923644dbe5c686b2736d15421eb75bb97297d763eaeeebc872ea58"
+    },
+    {
+      "path": "src/components/ProtectedRoute.tsx",
+      "sha256": "9b0902d0d83e13c28d8cf98ca3d517952fbc9f84398c2b2c07d2455bf584c481"
+    },
+    {
+      "path": "src/components/SafeImage.tsx",
+      "sha256": "4e138775d263a5748dee742362933a22ba28963014f0c5a2161af2966769852e"
+    },
+    {
+      "path": "src/components/SaleFinancialBreakdown.tsx",
+      "sha256": "c771e032949b9f6a7e2d4b16bdcaabac795465990b3c139c826bebe05333fbec"
+    },
+    {
+      "path": "src/components/StoreDelivery.tsx",
+      "sha256": "5e074405c4e86a1569c716a4e3ef6b5659a79f5fcbef00a293c1f767b82427f4"
+    },
+    {
+      "path": "src/components/TeamManager.tsx",
+      "sha256": "43758db0a416f0b43ec262566b4cb8aed2bb06b36c5c1e2c04b0fcb1577d3db3"
+    },
+    {
+      "path": "src/components/advertisements/AdvertisementBanner.tsx",
+      "sha256": "a26a66a1e5bb4f74fb334f7c9015facf0315094198c784f4d75012369ade9106"
+    },
+    {
+      "path": "src/components/advertisements/VipClubPopup.tsx",
+      "sha256": "38080d520e707db194a4c19ab1b9ff09af39d843e8e922aca718fe360009cbc4"
+    },
+    {
+      "path": "src/components/advertisements/index.ts",
+      "sha256": "0ad78fcae14affea255aff26d4cc2d2bb7fd79d0859f011da9e97ffcbfbbc8af"
+    },
+    {
+      "path": "src/components/auth/PasswordStrength.tsx",
+      "sha256": "ecee0f8dbf2c95a9ab8619c5b92f52e98840177c46eda7c363a95a29a4f41252"
+    },
+    {
+      "path": "src/components/auth/RegisterClientForm.tsx",
+      "sha256": "b22947c8f066ea1e54ed68039929fdc94cfa2a4efe547970e0808df018c5a939"
+    },
+    {
+      "path": "src/components/auth/RegisterCompanyForm.tsx",
+      "sha256": "06c121dc7ac3fab786e376cf9cc0be86c1047aa2c155642484597563b6761d30"
+    },
+    {
+      "path": "src/components/auth/RegisterCourierForm.tsx",
+      "sha256": "11002677cae0507e5839b44b792013c79036ade9c19995f9e11a6a3d95f05159"
+    },
+    {
+      "path": "src/components/catalog/AdaptiveProductImage.tsx",
+      "sha256": "c9a3dc045ed8fee3fb0d5ba5429a1c568fb9dc9faabbcbdff495cbdd250b8dbb"
+    },
+    {
+      "path": "src/components/catalog/AdminProductImages.tsx",
+      "sha256": "ebbaa8a63cd9b20b8f32b6d07751f96fdc18e55c37d8cfa511166ef163f2e504"
+    },
+    {
+      "path": "src/components/catalog/ProductMediaGalleryEditor.tsx",
+      "sha256": "11daba91a209edb8607bb5d8a585834a2399779229b1aba08a9bf1bc087ffef1"
+    },
+    {
+      "path": "src/components/images/SmartImageUpload.tsx",
+      "sha256": "40d79315916d93528af2ed8cf1ad2e38bbff59b398cf7cbb6b44f7843655c129"
+    },
+    {
+      "path": "src/components/integrations/ComzyraCatalogManager.tsx",
+      "sha256": "f1da5793542213362d26f37e891cf9c4ec67455c8d1719362ef80300175233c0"
+    },
+    {
+      "path": "src/components/integrations/ComzyraMixturePlanner.tsx",
+      "sha256": "09bf3fb0e1fabeeece3602abc2f8eccf28ee225c01684a8210e84a2233d1d5a9"
+    },
+    {
+      "path": "src/components/integrations/ComzyraOperationsPanel.tsx",
+      "sha256": "b748979759d36c8c390bed9130547ecf0faa744e176f8229c1d53d24b30aff88"
+    },
+    {
+      "path": "src/components/integrations/ComzyraSyncOverview.tsx",
+      "sha256": "e53a87a2529698e0a166012c48f5414815e89f32ec399d1ea628fab9f8732636"
+    },
+    {
+      "path": "src/components/integrations/UniversalCatalogManager.tsx",
+      "sha256": "e2aba81c13dcfb60ce048a87aa4589c92068a3b9af760743f97267954113ba03"
+    },
+    {
+      "path": "src/components/market/BrandIntro.tsx",
+      "sha256": "35cc9f2cfb5fbecf75c97949c6cc1e776dc95d62be40fe190f867db4051d89cc"
+    },
+    {
+      "path": "src/components/market/CustomerCampaigns.tsx",
+      "sha256": "d4ffd68f4aab2d721e74b3f3bc1e354f202d0250e6228172281feb8d8da861bc"
+    },
+    {
+      "path": "src/components/market/MarketExperience.tsx",
+      "sha256": "26960b30e0869988c557dd41da64f7b5d4b890b4dfe519214bc0bcb0f1c920bf"
+    },
+    {
+      "path": "src/components/market/StoreExtras.tsx",
+      "sha256": "9aa179100aced8841b62dd0f2892680e02a92580ebb56ee2970a2fbd8e374464"
+    },
+    {
+      "path": "src/components/security/ChangePasswordCard.tsx",
+      "sha256": "dd4423b089a67346b8abcd3628547300590022e68cb8990813dba00e93f43cca"
+    },
+    {
+      "path": "src/components/security/TurnstileChallenge.tsx",
+      "sha256": "3a132335caadb2cf727ae559cfa5359a1d8091b1d94d1ad3fc37a305d7cb4aaa"
+    },
+    {
+      "path": "src/components/ui/alert-dialog.tsx",
+      "sha256": "c8b01137c7552e63c9ccf2c38ef92e5417bd6616b6980d56d3015db027465283"
+    },
+    {
+      "path": "src/components/ui/avatar.tsx",
+      "sha256": "4a8bc00e5514912c54d414e207266fa100906aec2754d590adcc8ccc46d4c5c9"
+    },
+    {
+      "path": "src/components/ui/badge.tsx",
+      "sha256": "b851d9ba385c4d60de471c5f43da38067298bbcc3470807e992acb224041c75c"
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "sha256": "369b37b6a815868af9694a6e05d5cd18eebf957f8dc37d163dae3947bd8eca3c"
+    },
+    {
+      "path": "src/components/ui/card.tsx",
+      "sha256": "bdfb74248321c52e89c2129d9d8088a56a3e33dd7850a7c9b0563a7b5ac937a0"
+    },
+    {
+      "path": "src/components/ui/dialog.tsx",
+      "sha256": "8e755711b3fd5e8d7339baea7627da546293fe2df1a88775729c2857e0de4b57"
+    },
+    {
+      "path": "src/components/ui/dropdown-menu.tsx",
+      "sha256": "b1ede0a4144b64853dc7ba62d184c09df479482eada86f936ce5b3d0b67a9a19"
+    },
+    {
+      "path": "src/components/ui/input.tsx",
+      "sha256": "3d4ad0a51578102a6a61c0e1597f5424da2d6313f3831961dc12144bcd8253c8"
+    },
+    {
+      "path": "src/components/ui/label.tsx",
+      "sha256": "d5dc9497cbb28a5401b864bd44a15f010c302584fbe8e07e015dbe443f103753"
+    },
+    {
+      "path": "src/components/ui/popover.tsx",
+      "sha256": "ee5f78ece57c9e8eb5f9b4186e2bb9ebe46b69b52f03f1edd9a601883bc64772"
+    },
+    {
+      "path": "src/components/ui/progress.tsx",
+      "sha256": "bdc4847f05de3aea1276966e0df9b4a293297f0ca7d7b430a1cb16cf5626728f"
+    },
+    {
+      "path": "src/components/ui/scroll-area.tsx",
+      "sha256": "998181a10164aa6e508210064ba61b2f772a92958d7bb2141867007f0ebd9783"
+    },
+    {
+      "path": "src/components/ui/select.tsx",
+      "sha256": "ad570650b78a3204d202a87f5db6caa6e038c1baf55d599456fafa4e158bf8c0"
+    },
+    {
+      "path": "src/components/ui/separator.tsx",
+      "sha256": "6c271e740c3d7b54947bb727383e5355788f0176b7b683c3bb970cad9883dded"
+    },
+    {
+      "path": "src/components/ui/sheet.tsx",
+      "sha256": "e7d726b34d0f3214f597a844c7f2c4fc869933f7433eddb74e7fd2eb92500be3"
+    },
+    {
+      "path": "src/components/ui/skeleton.tsx",
+      "sha256": "a229c310b9cbcb01ddd5e580865a6f14a19061aff7f6a97ef82a40b6a83583a4"
+    },
+    {
+      "path": "src/components/ui/slide-to-accept.tsx",
+      "sha256": "1632fe23a972d36fae27dad5dc31c28fc5a6f88e94f3e2e394479ede34f20469"
+    },
+    {
+      "path": "src/components/ui/sonner.tsx",
+      "sha256": "720fa5658777a469a3096e2fbb59b8f3453c744aab53a35d9ad47c873177b4ca"
+    },
+    {
+      "path": "src/components/ui/switch.tsx",
+      "sha256": "99cda942c2d215d8f25dd33ae06ed1278bcf912b262ed0e907b04f35881ac507"
+    },
+    {
+      "path": "src/components/ui/table.tsx",
+      "sha256": "fab18d9eeb84781f534330ff4b2c2cbe3a93f9bdf5c449debff2f682a83a4876"
+    },
+    {
+      "path": "src/components/ui/tabs.tsx",
+      "sha256": "b313d08a8c85e586a282b615cf30ce0b6ec1eca3ea92149b731f14b4082f4d71"
+    },
+    {
+      "path": "src/components/ui/textarea.tsx",
+      "sha256": "fd9b55cda4c622b5029a940e06a4aef5cbf4abefb47a74eba140c4c397d73073"
+    },
+    {
+      "path": "src/components/ui/toast.tsx",
+      "sha256": "8f4db67ae4633904c3cccee6629a1061472bb23f5368e5b7e72a306cc494f9d3"
+    },
+    {
+      "path": "src/components/ui/toaster.tsx",
+      "sha256": "600d661340ddc3ee7b5f9088684e1b3072cf60c9275b2f84bf4860dc29fe0fba"
+    },
+    {
+      "path": "src/components/ui/tooltip.tsx",
+      "sha256": "bd9361649477cf9496f4b48415a2eafb9ae1ebca81af58a29b61b1516adc88c1"
+    },
+    {
+      "path": "src/components/whatsapp/ProspectingCallCenter.tsx",
+      "sha256": "623cfcfffeb0d805d8c5858c5bd56ed7016b1df27a873e9fe2c77d0bd93174ae"
+    },
+    {
+      "path": "src/data/documents.ts",
+      "sha256": "4b39010caa94ed3f9f2cc96366d9c80a15c59fb3cd36f1fd0d5175cca9fa5b79"
+    },
+    {
+      "path": "src/data/tutorials.ts",
+      "sha256": "ac6e2b092eed30ba824c2d66fb23d111d2acf6316d54c4b677a9052b0e10c755"
+    },
+    {
+      "path": "src/hooks/use-cep-search.ts",
+      "sha256": "c3509fd4d73a901b25d443053c80f093aab8feb915da75ca0113071b39085329"
+    },
+    {
+      "path": "src/hooks/use-chat.ts",
+      "sha256": "370ca0e30f1cfd1cb66b0fc10368399bcb8be2767025e6081b6c2a686254094c"
+    },
+    {
+      "path": "src/hooks/use-geolocation.ts",
+      "sha256": "8df78c258f8a1b659eff592b9297a03bad998467bec9ad07690956691f9b931f"
+    },
+    {
+      "path": "src/hooks/use-notifications.ts",
+      "sha256": "22f12ca4a371803fd76dbb6e7511ed008055185ac5511dde394a7a89e4fa68ba"
+    },
+    {
+      "path": "src/hooks/use-toast.ts",
+      "sha256": "0602ac84d95719f2a27075ce60333db73128e09c0b07365dce7f9c77441c9d7c"
+    },
+    {
+      "path": "src/index.css",
+      "sha256": "37fc0a4fed7d78cece00e6aff9dd90ccbde3a30d03d6b9a3e87c1cfc1880dd59"
+    },
+    {
+      "path": "src/integrations/supabase/client.ts",
+      "sha256": "225e1039c5f567b885ff150030972704dbe6fa4ab17f0583674b82c53c6e67e1"
+    },
+    {
+      "path": "src/lib/access-context.tsx",
+      "sha256": "340f3b96179b07000975b39f3fd45c2b7ce76c614d3c163574d45c79dc42676d"
+    },
+    {
+      "path": "src/lib/access-permissions.ts",
+      "sha256": "ba709490c128defbd35f2af594d78be6b2748b63801db18e17dd032b5781e90d"
+    },
+    {
+      "path": "src/lib/advertisement-context.tsx",
+      "sha256": "c781d5a0f30c822f7e7f54efbe14ea67bd8f33a66ac62a0c3d16d74c7ef81d42"
+    },
+    {
+      "path": "src/lib/api/client.ts",
+      "sha256": "1a1c9fda4d0ffe402d39f19d2ce4e18f999a7f08dd3d9a7e39b56116d28096e5"
+    },
+    {
+      "path": "src/lib/auth-context.tsx",
+      "sha256": "a00c8f4082d516ce1cd42de06c70c2b3d71d9eba1e32e38f845dd6862ce8b230"
+    },
+    {
+      "path": "src/lib/businessHours.ts",
+      "sha256": "3c918550eb2b476ba00e2d8a87689984a1e026a315b4151f0941d2275eaf13a0"
+    },
+    {
+      "path": "src/lib/cart-context.tsx",
+      "sha256": "1d0b49a37cc844ad490eb16f56036035982415d529d0f516c9892b5bbcf34dd4"
+    },
+    {
+      "path": "src/lib/change-password.ts",
+      "sha256": "98691bfcefd46a12f84677f0353730e903e63aa9d1d2ac2f6a729247a8ea7126"
+    },
+    {
+      "path": "src/lib/clipboard.ts",
+      "sha256": "1fa1c97fe89d8e94bb8191decdbe8cb5bad22b6e8ec92e97ad07b03a9d70f3ee"
+    },
+    {
+      "path": "src/lib/courier-status.ts",
+      "sha256": "2a9aba249a4999fa52fae462b6885b3220b01bae89337bc9f84a88ae816dbc9d"
+    },
+    {
+      "path": "src/lib/customer-campaigns.ts",
+      "sha256": "e93e555704d62b233a5d76342ca28700dca52697e6e8c4560a4b3c69cdf15e2b"
+    },
+    {
+      "path": "src/lib/deliveryPricing.ts",
+      "sha256": "009351f267083ed22b351f0a1f93d2c828b2d45d1ed988983e01df06c56c5167"
+    },
+    {
+      "path": "src/lib/edge-function-error.ts",
+      "sha256": "c19906e59c842c288b05d29e9a4f9104ddec74b14994cfad1a337a9bdeb8a57a"
+    },
+    {
+      "path": "src/lib/env.ts",
+      "sha256": "d7060dd07575285bbb3f359b51673ba631f44f10bbaa96e9a9ba401f07a94d3e"
+    },
+    {
+      "path": "src/lib/error-handler.ts",
+      "sha256": "f3fafdfe063920d5d4cf95a60c603e5d14056c49edebac0f8dac0dedb33da04a"
+    },
+    {
+      "path": "src/lib/fcm-android.ts",
+      "sha256": "5444fe160dcf2363c98468436bfd7116a0a311c5f9c5428517cb201f09a983b4"
+    },
+    {
+      "path": "src/lib/food-availability.ts",
+      "sha256": "de892918175b1e88f08e4eab7c27e023eb4db1d6e889c988c09bfcf1b79f1629"
+    },
+    {
+      "path": "src/lib/frontend-recovery.ts",
+      "sha256": "8f68fb35aa0d983ea5718fbf0932ee8629618bbcdc784cd062033b82de83f491"
+    },
+    {
+      "path": "src/lib/geo.ts",
+      "sha256": "53e7360607088009d98b40e622c61e8a03b35ff6a9d20abeebdd18b5fb885d42"
+    },
+    {
+      "path": "src/lib/image-system.ts",
+      "sha256": "f038f1462357b9fe14bfea16c05d5e877204d9cc99de8fdcf8c73e9ac5217563"
+    },
+    {
+      "path": "src/lib/native-app.ts",
+      "sha256": "869494c0719205b82d79420f050658952d8d5adf76b19d0f19bf3906af854dd1"
+    },
+    {
+      "path": "src/lib/native-document.ts",
+      "sha256": "3dff94a01ae7f87dc26422b00100249244a089f4c999e28814d7e1bc2992a02f"
+    },
+    {
+      "path": "src/lib/native-links.ts",
+      "sha256": "08ac15e970c60af42380c7f2fd71bf3ff300aff6ec0405a03b376a67be896f9c"
+    },
+    {
+      "path": "src/lib/nearby-stores.ts",
+      "sha256": "cb13599a97231901affb869b1663c45d8adf96c8d7de445d4280fdc444f95e94"
+    },
+    {
+      "path": "src/lib/notification-route.ts",
+      "sha256": "03eb9899aaed7baecc8184f64feffa59a75751a3896f68c64b65429c9fe1161a"
+    },
+    {
+      "path": "src/lib/notification-sounds.ts",
+      "sha256": "29a99015539b6703526acc776b8e1bb82504fa72b3f393ded557b0969a4fc332"
+    },
+    {
+      "path": "src/lib/order-state-machine.ts",
+      "sha256": "d14fa3de00dfd5964c70ff5821407d004229b8993682d9e4f68d0189d599196d"
+    },
+    {
+      "path": "src/lib/password-policy.ts",
+      "sha256": "b44ce8f33da97572327aaa1b991d63c7a78c80ed8d6e7fcd6fd2eded37defbe3"
+    },
+    {
+      "path": "src/lib/password-recovery.ts",
+      "sha256": "bc83d2ecf6bfa26ad39e9e72e2360abaaf0deb6f17afa07f61059dd009005323"
+    },
+    {
+      "path": "src/lib/precise-geolocation.ts",
+      "sha256": "4421576ac6da3ffa71367509966d385f47a66ced7d512d9159fea2c17c5ff095"
+    },
+    {
+      "path": "src/lib/public-company.ts",
+      "sha256": "c5cb132138771d170b5db9d3ede8be4f4497f70d9a3580eb695bd355f7a100c3"
+    },
+    {
+      "path": "src/lib/receipt-print.ts",
+      "sha256": "0ed89c865d93730936ee7e0c036d170b9fc53ef2015bbb88dafab51cda91be82"
+    },
+    {
+      "path": "src/lib/registration-error.ts",
+      "sha256": "bd3ede912213477aed1eab5856b3c50ef3f249e484731cd96ec8cf78e7883b6a"
+    },
+    {
+      "path": "src/lib/store-sections.ts",
+      "sha256": "33bac0a5edc80329e78b9071e950830a08241f9fee1638154da963a0b8477316"
+    },
+    {
+      "path": "src/lib/tutorial-access.ts",
+      "sha256": "74c8f54d8c6d2ca2b8fdf108c4f1d9fdf96c565280504b0a2227f042f43c4b97"
+    },
+    {
+      "path": "src/lib/types.ts",
+      "sha256": "17caeeb91ebfb45f589ed9be6dde1abb473ed6f2920c3224bde68f023fd178a7"
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+    },
+    {
+      "path": "src/lib/workspace-api.ts",
+      "sha256": "2ec82886cffd1ddd26c75fb1ffbf2547fd50d179a26551e8755d1a349bf06bbe"
+    },
+    {
+      "path": "src/main.tsx",
+      "sha256": "875187b502f2dec7944acf55347600b51f7f00643913ef06d11367c5b10d7d0f"
+    },
+    {
+      "path": "src/pages/AcceptInvitation.tsx",
+      "sha256": "0e04587d502416ba8bb41409d066379815070c975981e43ef85b4ad6f65cd509"
+    },
+    {
+      "path": "src/pages/AccountDeletion.tsx",
+      "sha256": "617078214b7db7775d34bc70373eb29073625c8d17ed6b53dcbd1609f2607985"
+    },
+    {
+      "path": "src/pages/AdminCampaigns.tsx",
+      "sha256": "7057186f5665d29467770c7dfcc67083454385b5ca32ce8094547b635f21edce"
+    },
+    {
+      "path": "src/pages/AdminCompanies.tsx",
+      "sha256": "29ae543413cfaf5cedf5554f72a9a0ad8b2b4b35613ee9cdba3f2caf62b6af2f"
+    },
+    {
+      "path": "src/pages/AdminCouriers.tsx",
+      "sha256": "e27e9155dd9e5ed864f97d2b34c88a3696ee8ffdcc3cfe4f2a81f807b1d463e1"
+    },
+    {
+      "path": "src/pages/AdminDashboard.tsx",
+      "sha256": "d14d0766d482b903d9033b6c5961abd75fabfa95b8310d146b1751f784ea171d"
+    },
+    {
+      "path": "src/pages/AdminFinance.tsx",
+      "sha256": "bd42afbb399f3315f28fffa3d4754dd69ef4f61e788ed168ecc4257f1e60153f"
+    },
+    {
+      "path": "src/pages/AdminFinanceDashboard.tsx",
+      "sha256": "7b9de2e784fac6a17b2c3eb6200ad64e910468913077783c4d268c161974e786"
+    },
+    {
+      "path": "src/pages/AdminFraud.tsx",
+      "sha256": "bacd1e971473daa4b31419c93c616934a7b57ee8ebbad98bc4552cb26707f385"
+    },
+    {
+      "path": "src/pages/AdminLogs.tsx",
+      "sha256": "31598ca4ee1f0836e31c53e3563985d7833e69b0dade9d83b7c7856f1a7894a7"
+    },
+    {
+      "path": "src/pages/AdminOperationalDashboard.tsx",
+      "sha256": "47526a3639662ab650420f592458e62450105e780505f5ac08535a089dbd7433"
+    },
+    {
+      "path": "src/pages/AdminOrders.tsx",
+      "sha256": "a0b648872a0507694389ebba051bf283357f745b361cd8270a39308ee383ba70"
+    },
+    {
+      "path": "src/pages/AdminPaymentIntelligence.tsx",
+      "sha256": "0fa9de4d52ef9602e3bbe399c673a13a9cec0c20e87cc7682226a1f0217af883"
+    },
+    {
+      "path": "src/pages/AdminPayments.tsx",
+      "sha256": "fd5b59f3615def8646b823431dd2e68b57f4d56b0bd84077f75eefcbcd40f7c8"
+    },
+    {
+      "path": "src/pages/AdminSettings.tsx",
+      "sha256": "68558647c2825f4075faf2951d54d2d11356d866ed6e59616dd494b21934c818"
+    },
+    {
+      "path": "src/pages/AdminStoreSupport.tsx",
+      "sha256": "62290be349b128be93e8d3f443a7f4d76fb59c576c6abfb451eaa2fecb60f799"
+    },
+    {
+      "path": "src/pages/AdminSupport.tsx",
+      "sha256": "899a0a285f6e40d4c4ead51ced5797081011a900c5bd55c05a2473e659f64abf"
+    },
+    {
+      "path": "src/pages/AdminTeam.tsx",
+      "sha256": "64c7ae1ae22313a7a92d70c3f515dd6e0afe77622ec403860de101b1e48330a5"
+    },
+    {
+      "path": "src/pages/AdminUsers.tsx",
+      "sha256": "1ac0bfbb2ce41f29566bde61a044f15a2b66b83474c953214edab8c2c065e781"
+    },
+    {
+      "path": "src/pages/AuthorizeComzyraPanel.tsx",
+      "sha256": "8aae91a73d30eddb7523a6801ca6544f3d3f04703c4628776c644d6f0099c1bb"
+    },
+    {
+      "path": "src/pages/BusinessAds.tsx",
+      "sha256": "d7cddf5b0aaa28db539fe439feb445012d4055cd2b0a7a1081c32a526b6e0590"
+    },
+    {
+      "path": "src/pages/BusinessDashboard.tsx",
+      "sha256": "0cbf7de4fee434c4c23f83644582575a411473f576977cccd48f7dccd172c37d"
+    },
+    {
+      "path": "src/pages/BusinessHours.tsx",
+      "sha256": "546667bbc47fb861b9fe861f26901a4a9cccd7a218bea3591706e554efc1851e"
+    },
+    {
+      "path": "src/pages/BusinessMediaStudio.tsx",
+      "sha256": "9a824333ce9334fd0efe4b37bb3e865d46e2ecc35574db337204462e51ca8f9d"
+    },
+    {
+      "path": "src/pages/BusinessOrders.tsx",
+      "sha256": "966f587ee5e2da2e622701d14b620db20259457404673282caba1119f20187d1"
+    },
+    {
+      "path": "src/pages/BusinessProducts.tsx",
+      "sha256": "24da154c5158e8e04f622e48e816b28027014d0fc079f24e7b31181ebcd2bdd9"
+    },
+    {
+      "path": "src/pages/BusinessReports.tsx",
+      "sha256": "66fb12311e042c7721a133fafd3dd5141c951d248a0cba6fd6d2638fc24ba813"
+    },
+    {
+      "path": "src/pages/BusinessSettings.tsx",
+      "sha256": "3f404a5c8474c0b5ae81f359c2339c53e014893ffa5e1ce1f140a7bb0854e575"
+    },
+    {
+      "path": "src/pages/BusinessShipping.tsx",
+      "sha256": "8fa761d28937ad9c771ef69804b4d7ef6ed80760e17508ff65fd865d47b01af8"
+    },
+    {
+      "path": "src/pages/BusinessTeam.tsx",
+      "sha256": "fea5e3231d141d67cc0cf6f9720d82fcb8e237a6f7e8e6beb4d11212e394f9df"
+    },
+    {
+      "path": "src/pages/CartPage.tsx",
+      "sha256": "aa14d5d632850cd8a1089b9c62bbb85ddd42a64aa1e9d3d84264ab27a88ff4c7"
+    },
+    {
+      "path": "src/pages/CourierDocuments.tsx",
+      "sha256": "f7967dd7b79af5b139104dcdbb1cfeaddfea9927c5967f57a13fa921689c23a6"
+    },
+    {
+      "path": "src/pages/DeveloperPortal.tsx",
+      "sha256": "e563e027ab0563bff93e40fb8e5425cc8aaa8997070bab9a407b335e0d70c7be"
+    },
+    {
+      "path": "src/pages/DirectMessages.tsx",
+      "sha256": "44075627240fd41094e66c90d2a364eb20087111f019a28ff4d28320198db652"
+    },
+    {
+      "path": "src/pages/DriverApproval.tsx",
+      "sha256": "75a630b1ad26f8052b551ed57056e55d01343da2bae3a07601cc7c8b61918e7d"
+    },
+    {
+      "path": "src/pages/DriverDashboard.tsx",
+      "sha256": "9180f1a3d3dfe7b42131dc2a0dcef88df6908b7ffce7ef8bfdf151219ad7d9b2"
+    },
+    {
+      "path": "src/pages/DriverDeliveries.tsx",
+      "sha256": "06c62f8ecbbf821eb1ce885728a99c821fd2d5fecb585ac1c90dfef1c8e202b7"
+    },
+    {
+      "path": "src/pages/DriverEarnings.tsx",
+      "sha256": "211d2746f6bca7a3d0064a255ecee447868ac2b7326c03d6e551ef1a45358a98"
+    },
+    {
+      "path": "src/pages/DriverRegister.tsx",
+      "sha256": "82f619b0ca0c35d53e9d8ff22c3fc97cba3eafe443f6661f73ab7296b26955f5"
+    },
+    {
+      "path": "src/pages/ForgotPassword.tsx",
+      "sha256": "f4e5542c3840151f83e6ec691e336afa14c2636b9674b4f82b7ecaf8c51e0124"
+    },
+    {
+      "path": "src/pages/HomePage.tsx",
+      "sha256": "bc8ceadbd5eae33e6c993dd43e7da2bf37862b4571633d6335b54c05f341b42a"
+    },
+    {
+      "path": "src/pages/IntegrationsPage.tsx",
+      "sha256": "86cd3543b1e8844fcc43c3b90f940f60c371d2e22e48e52ffb3d6816b8acc4eb"
+    },
+    {
+      "path": "src/pages/LGPD.tsx",
+      "sha256": "36cbb133433a16908ec338e6bd4b882786f93564be4925e221503f67fbd68b75"
+    },
+    {
+      "path": "src/pages/LandingPage.tsx",
+      "sha256": "bd9c76e909547cadf9730abf307b3676d09ad78cf1bba677628adb5c4ff8c77d"
+    },
+    {
+      "path": "src/pages/Login.tsx",
+      "sha256": "05ef064508b69b302147d2cb1b93f9b18e99ac485791dbdbf261c2e6bb4fc972"
+    },
+    {
+      "path": "src/pages/MerchantTerms.tsx",
+      "sha256": "f300c1aac8ab8c504fbf15997344a5a0e51308620384c21618e41aec52ea7148"
+    },
+    {
+      "path": "src/pages/NewTicketPage.tsx",
+      "sha256": "94ba342b55fec49c2f57ff8ee1a41c2d5d50a4d831691b2b1bb9284eddebdcba"
+    },
+    {
+      "path": "src/pages/NotFound.tsx",
+      "sha256": "a36a58816a781780bd3ffd098d916c5cf45c0908a618b897f489889c3d7fe80f"
+    },
+    {
+      "path": "src/pages/OperationalPanel.tsx",
+      "sha256": "e95404fc833adaf25baaf8f5f2663663ef58a7754cb690775d097d997727e839"
+    },
+    {
+      "path": "src/pages/OrderTracking.tsx",
+      "sha256": "fb974100e34fde0914d99bd5f125555315a62012e6ced81b30f4821b529ec3e4"
+    },
+    {
+      "path": "src/pages/OrdersPage.tsx",
+      "sha256": "67f2d4058d10d4991596963a79f748183677c49ec0bcb09910401bb978e1da01"
+    },
+    {
+      "path": "src/pages/PaymentPage.tsx",
+      "sha256": "5ff32f0242f6e67b21b658772e75d0a93ca1ff419f25ea3bd216ef20678152e9"
+    },
+    {
+      "path": "src/pages/PrivacyPolicy.tsx",
+      "sha256": "1c084ea59149e3cff3ddf240d67c545c92b10dda1fe03200fd306baf882cd780"
+    },
+    {
+      "path": "src/pages/ProfilePage.tsx",
+      "sha256": "df23d4cbf468a9fdc5625014ee31f23c7d83f57c9cc93dd1e8f2b36173b356c4"
+    },
+    {
+      "path": "src/pages/Register.tsx",
+      "sha256": "a2096fca8a18b2b5a542116dad54eb50df2bc1f2671bdba4aea1be1dd1caf2bd"
+    },
+    {
+      "path": "src/pages/ResetPassword.tsx",
+      "sha256": "a6a36ab6771d62fe4766f55cf62fa286ff85d360c0c5e27e62d19bf145d5e873"
+    },
+    {
+      "path": "src/pages/ReturnsCenter.tsx",
+      "sha256": "2086a5e20e79cceb0778ce2a74c46721de2a0b59903474dc9ab51ccdecc70ac3"
+    },
+    {
+      "path": "src/pages/ReviewPage.tsx",
+      "sha256": "b3a1f5049ffc8882d29d2da9b35ff62ab16b0dddf5f3556a46595987275c9dfc"
+    },
+    {
+      "path": "src/pages/SearchPage.tsx",
+      "sha256": "0822a088a43048257c027e3d020c063d750a92079a9dd877035f958a9a187f41"
+    },
+    {
+      "path": "src/pages/StaffDashboard.tsx",
+      "sha256": "8b55fd923c0406d1e479c28bc08e60c8b47d43c66f7a33a6beeb7aab813d0553"
+    },
+    {
+      "path": "src/pages/StorePage.tsx",
+      "sha256": "72b46a8ec9ab5c085ee8cbc12559c98786b25d25fe6cd906a40a337798d389ec"
+    },
+    {
+      "path": "src/pages/StoreStaffWorkspace.tsx",
+      "sha256": "3527d92774bc7975a6838b4ec306951735af8551a5a2bd4d55580bef75019a23"
+    },
+    {
+      "path": "src/pages/SupportPage.tsx",
+      "sha256": "75e6871fc2b91459c6b0bfc531a1628b070001b58fa5f775aa185720fb4c7669"
+    },
+    {
+      "path": "src/pages/TermsOfUse.tsx",
+      "sha256": "f985d9ffe1543296e45600a5ea06b8517f429e56b05d6c9b3729f56c51fd4c5f"
+    },
+    {
+      "path": "src/pages/TicketDetailsPage.tsx",
+      "sha256": "22bd8c6e24f0e0d8621c16012c2466a1734f19f0d26060642e33b87440f826e5"
+    },
+    {
+      "path": "src/pages/TutorialsPage.tsx",
+      "sha256": "43f01b73e21d27325e7910b8b5a7e288fc6b9a49022b21dbb73b5bdb7997dfa3"
+    },
+    {
+      "path": "src/pages/WhatsAppCRM.tsx",
+      "sha256": "603a9bb116594a2b72453574ae6c203c2f44187d5ad185ed5a0fb2c18ed1e9ef"
+    },
+    {
+      "path": "src/pages/WithdrawalPage.tsx",
+      "sha256": "6f5b434887c983b84c71234ae0affabc4648c5d8b1013270a9d5551f45f02682"
+    },
+    {
+      "path": "src/services/addressService.ts",
+      "sha256": "2d4672b692caac8f2a383223007cdcb53c46f35c5b6c5657c0681a9c7034f088"
+    },
+    {
+      "path": "src/services/authService.ts",
+      "sha256": "d6ce3586275993de1d80cd3fcce22dcddf2a972b0750f07073008a0c1001f58e"
+    },
+    {
+      "path": "src/services/chatService.ts",
+      "sha256": "bfd20b15fcf20a2e1f08e7cca3fd2be50cfe3f45df32eed6f6219076b08c06f7"
+    },
+    {
+      "path": "src/services/companyService.ts",
+      "sha256": "40886da004080a528d5ab745c50effbc28be916b49333760e896060e1acc3cab"
+    },
+    {
+      "path": "src/services/conversationAttachmentService.ts",
+      "sha256": "aad9a03e91db19e194fd37c2cbd08d784e649fff1fdb58d71173ff7684f8e183"
+    },
+    {
+      "path": "src/services/courierDeliveryService.ts",
+      "sha256": "d5cfeaaaf44aa35743e02ed7332074987ff5c75ef3f04f7fec0315b66070b525"
+    },
+    {
+      "path": "src/services/courierService.ts",
+      "sha256": "d384573d459d7fa5f220166145dfee7bdad5f77172ef849e2603f81ddc0046d6"
+    },
+    {
+      "path": "src/services/developerApiService.ts",
+      "sha256": "0b97e32ea2b30dbf54f8b90c05b20b9d79d63e3bd76edea742afab88c301466b"
+    },
+    {
+      "path": "src/services/fraudService.ts",
+      "sha256": "0be3428f0e264d6496da0b1b0d02b7f7c65359fc43e5bd023b93dc5a5b95d1c8"
+    },
+    {
+      "path": "src/services/imageUploadService.ts",
+      "sha256": "ce047658130cebefbdaf7fbaa00dbe3047693862a45262304892b6a28912e60b"
+    },
+    {
+      "path": "src/services/index.ts",
+      "sha256": "178761d61316be2147833fb09af99a43a3c737641c421099430e1a30f4d722f9"
+    },
+    {
+      "path": "src/services/integrationHubService.ts",
+      "sha256": "6209e49b5d44a1d35a33ff83d0cad28a9d0becd55624174255cca6e4818bc538"
+    },
+    {
+      "path": "src/services/managedImageService.ts",
+      "sha256": "efffc2e66db94c7e3b12a01c64dadb71297d98fe757e48e1fdcfaad7bf49f399"
+    },
+    {
+      "path": "src/services/orderService.ts",
+      "sha256": "cb249dc23d872346a4b9f0ab1846e886613e39f1a8b183338cc1813a3a4b6aa4"
+    },
+    {
+      "path": "src/services/paymentService.ts",
+      "sha256": "bdc7f8070385ee1cc07285f097c8901c942e124c8f218bb24c1e08cfe1c359ae"
+    },
+    {
+      "path": "src/services/platformService.ts",
+      "sha256": "88e02c49bc0d5e682f91d88e50a6f5c5d9204ddde013f0caf5bfd6b97759808c"
+    },
+    {
+      "path": "src/services/productService.ts",
+      "sha256": "cf00ffe0d72b05f3ccecd85f58b1ff7bce47588e77c6d4a6b17aeba3f505bf7b"
+    },
+    {
+      "path": "src/services/reviewService.ts",
+      "sha256": "f345569a1c96c58c7a5f71a0b43c24cd86542e302cd0a0462f9baa7bba37fc6e"
+    },
+    {
+      "path": "src/services/splitService.ts",
+      "sha256": "6bed3112c47a29cb11a4fe57c4489f66e236916fc26d9dc62cc3560305c9e354"
+    },
+    {
+      "path": "src/services/supportService.ts",
+      "sha256": "99f26c4a6b24870fa993aa45e8108ff0d23325f2902d79b8123c9b47ab8f02e8"
+    },
+    {
+      "path": "src/services/userService.ts",
+      "sha256": "f437dbbecdc593ba89bae77e130477c2648185f7426bd9067ae4f49ee89821c2"
+    },
+    {
+      "path": "src/services/whatsappService.ts",
+      "sha256": "a1171620fe135409a0e030430c6c21cd42c0986bdf7fedf4a0c46ea2144a927d"
+    },
+    {
+      "path": "src/services/withdrawalService.ts",
+      "sha256": "fdf557289afe2a63ea2e9734c8c0f28b1dda4efca8f6512cbfa80e8e517c94ea"
+    },
+    {
+      "path": "src/vite-env.d.ts",
+      "sha256": "b29fe2d696cc77df28cb732745e264c5903f273fa4ec74582837a392a5c8caee"
+    },
+    {
+      "path": "supabase/PRODUCTION-PAYMENT-FINALIZATION-NOTES.sql.txt",
+      "sha256": "e3aa94f1d3dcf850672c57878f639fbe0847faafeb80edc5d824f23bb6f35c29"
+    },
+    {
+      "path": "supabase/config.toml",
+      "sha256": "31e2b526e382b5dd5e81cd6032bca27ed80104cdf0771dec3514b9ff3968ef71"
+    },
+    {
+      "path": "supabase/edge-check.imports.json",
+      "sha256": "5e14ce8996a59775c430da4ddad20e579bfc419af148a22c214f9dfb3ed50664"
+    },
+    {
+      "path": "supabase/functions/_shared/auth.ts",
+      "sha256": "3cef339be8a3f578b9e3b4d71973492f3d3b6b7b0eca5faca0e510316dcabe6d"
+    },
+    {
+      "path": "supabase/functions/_shared/comzyra-revoke.ts",
+      "sha256": "8f4ec5e8e138e69aa5c541d472b70d8f285fe05bc704b84a1545ee475fe5de4c"
+    },
+    {
+      "path": "supabase/functions/_shared/cors.ts",
+      "sha256": "5d43cd7d52cb418047bf88f11bce956686f37d10b53a976f4a9d3c4da3893eeb"
+    },
+    {
+      "path": "supabase/functions/_shared/deletion-guard.ts",
+      "sha256": "da89170539dbbab063ea66a28081f2596df4e2051b796468ba35f84b85fac227"
+    },
+    {
+      "path": "supabase/functions/_shared/evolution.ts",
+      "sha256": "fcfb95b4c12cbf5c96e0692e5fda0099d29ad96527fca075714d84f93307153e"
+    },
+    {
+      "path": "supabase/functions/_shared/payment-split-guard.ts",
+      "sha256": "6b789bd6aaf0befc5bb3f4672983c91aba9ea3b0e621679c034aca593f114590"
+    },
+    {
+      "path": "supabase/functions/_shared/payments/abacate-pix-split.ts",
+      "sha256": "446dc56f799ab75ecec547129ce8a75f2fd01c629781d15a9946a0a66567f172"
+    },
+    {
+      "path": "supabase/functions/_shared/payments/abacatepay.ts",
+      "sha256": "f890c6de40aff63324f76c6fea221bfc7a044098cb4007036ee1c27a0f2b5225"
+    },
+    {
+      "path": "supabase/functions/_shared/payments/asaas.ts",
+      "sha256": "a69105a2eef256d98360de48f69be5f21a7970fd2f5a35a08dc715fefaf66040"
+    },
+    {
+      "path": "supabase/functions/_shared/payments/provider.ts",
+      "sha256": "64fcd22e56699971cd2153c467de7986167e569efd65c81704d8c0dfcf1233b6"
+    },
+    {
+      "path": "supabase/functions/_shared/payments/routing.ts",
+      "sha256": "606fd756d34fc9eccf14e39f96c2a72cc5b4e446d79937d20426ca9fb74be3a8"
+    },
+    {
+      "path": "supabase/functions/_shared/xai.ts",
+      "sha256": "8eedb5a52865a26bf92bfeabc95f02c90cf1831fe9ada8d956f9a094bcd8a086"
+    },
+    {
+      "path": "supabase/functions/abacatepay-setup/index.ts",
+      "sha256": "97a3b583cf3737fdb82b78afe4864687ccb924af875fc20a44291635a2100f05"
+    },
+    {
+      "path": "supabase/functions/abacatepay-webhook/index.ts",
+      "sha256": "4843a06659c051d332d1c2ddd1b1f122695cc06e4bb43579f03e58672f5d09de"
+    },
+    {
+      "path": "supabase/functions/accept-delivery/index.ts",
+      "sha256": "d2cd01e72dfa3d47de1f336528e5069a1e538397755b626bcf62a6ef07bdebfa"
+    },
+    {
+      "path": "supabase/functions/admin-product-image/batch.ts",
+      "sha256": "ba9373a8db7eb8f01017ccc4339d8b36aedac170e98247e6412ee6cc6242ac95"
+    },
+    {
+      "path": "supabase/functions/admin-product-image/index.ts",
+      "sha256": "b6ac9d9dc816d46b43593e42865d94d939163a869e94c6db692d38360f261480"
+    },
+    {
+      "path": "supabase/functions/admin-store-media/index.ts",
+      "sha256": "0866a32e8c1fbad312ccbce175119a1ebb1f7e23b954b8a28a9a9cf0222b053d"
+    },
+    {
+      "path": "supabase/functions/asaas-webhook/index.ts",
+      "sha256": "77d39874451039e71ebd73f057f9fadd9b62c04286c64b9aa3c817b3daeb7397"
+    },
+    {
+      "path": "supabase/functions/asaas-withdrawal-authorization/index.ts",
+      "sha256": "8ed9b044ef6ca382952f81e15b5fc2cc6fec32ca11f9071ca01a8c0f3efaf0ea"
+    },
+    {
+      "path": "supabase/functions/asaas/index.ts",
+      "sha256": "88e8bed1f32dd990f2b46fc98edf2102996260d3fd7005a19fb21b15400c6d53"
+    },
+    {
+      "path": "supabase/functions/biometric-verify/index.ts",
+      "sha256": "1e362eb261c292c927b53a39f3bcc2218d58a3bcecf7e973314fd540bf91e6bb"
+    },
+    {
+      "path": "supabase/functions/cancel-delivery/index.ts",
+      "sha256": "0a8b0e0723d131b2f1dc7a84d2f20756d3433e1b1df5d6c07e8bc5257e1c0d43"
+    },
+    {
+      "path": "supabase/functions/cancel-order/index.ts",
+      "sha256": "860d0bcc4dce8c57962cbaeb8c9be943ee68ee41fdc163b6f5ebde7bf6de7f0b"
+    },
+    {
+      "path": "supabase/functions/ce-ads-checkout/index.ts",
+      "sha256": "c1c525c88ae0f4b2da5206863299c2db0410a5107c6e8ed80dfb6ee91a0d6d61"
+    },
+    {
+      "path": "supabase/functions/ce-ads-events/index.ts",
+      "sha256": "319b2307cf01b53e1a99658d6f87379fae47f02c59a633e1d12abbaad2f537a7"
+    },
+    {
+      "path": "supabase/functions/ce-ads-webhook/index.ts",
+      "sha256": "269c93179f1b3a06bee37bd766903aa81d233479539e752cff208b735894d450"
+    },
+    {
+      "path": "supabase/functions/ce-company-geocode/index.ts",
+      "sha256": "abe2be5be6e8e60a8ca5b6553fc46e0f8f538b173c04961cc7ac8acb11d6458c"
+    },
+    {
+      "path": "supabase/functions/ce-product-media-upload/index.ts",
+      "sha256": "41b463411f6493b838590a6a8ce30d2625debbabc6826b01c114e5e771f8f26a"
+    },
+    {
+      "path": "supabase/functions/ce-return-refund/index.ts",
+      "sha256": "a97b3c5b6a4773bfb0b6d8dd4aa924ab68b7ff5ee56ecca70f17206d7654ed52"
+    },
+    {
+      "path": "supabase/functions/ce-superadmin-delete-user/index.ts",
+      "sha256": "4a063407eba217ea2a0cc14e91c4edcf4c9e08af09148b76ebacd8b66e6028d9"
+    },
+    {
+      "path": "supabase/functions/city-liquidity/index.ts",
+      "sha256": "0d1fe5c883e8a6c41dd1aa9b59d627c6ba51a4a4d52f180d6f8210d39bceff39"
+    },
+    {
+      "path": "supabase/functions/complete-delivery/index.ts",
+      "sha256": "64aabb7e5369d1ccab31e8f85b11cab04b3c0cee5a521d548787f9abaca28c51"
+    },
+    {
+      "path": "supabase/functions/comzyra-subscription-webhook/index.ts",
+      "sha256": "f68f70247067ebc014a15ac1f83769dddcddbd5f367a2a92a8275c201c8b72a8"
+    },
+    {
+      "path": "supabase/functions/comzyra-subscription/index.ts",
+      "sha256": "9d1b07e209c6d534a905c3f80a568fe19320b4fe6fffe9b8655f30c1dc63229f"
+    },
+    {
+      "path": "supabase/functions/create-abacatepay-payment/index.ts",
+      "sha256": "6570d8595e97cba4993140e9f0ffa9717a6be46cbbad2bbd26b0925c53bc86c2"
+    },
+    {
+      "path": "supabase/functions/create-asaas-subaccount/index.ts",
+      "sha256": "fa707213ecff2862c8e5c4a65eea7791e19e2fbdcc753aec2100b04e296edc6d"
+    },
+    {
+      "path": "supabase/functions/create-delivery-request/index.ts",
+      "sha256": "f0fdde1bcf2ceb56ca7036206f8eeee65f00239d2c1c4051e3e7b52c25366e08"
+    },
+    {
+      "path": "supabase/functions/create-payment/index.ts",
+      "sha256": "259efbae804b77a2ddda5122024e305bc4a747b10e65a8b885e5ebde23922d4b"
+    },
+    {
+      "path": "supabase/functions/delete-account/index.ts",
+      "sha256": "27c1372c58c47b8de6dabb61612a00af77e3814d5331f7f357e2f2d6738625ff"
+    },
+    {
+      "path": "supabase/functions/developer-portal/index.ts",
+      "sha256": "b841546f03fc7bb5855741560e54693839ac05b834490d7f7a169f59348f7b59"
+    },
+    {
+      "path": "supabase/functions/developer-webhook-dispatch/index.ts",
+      "sha256": "9f538f0d3358e83c5246004cfda6eda6d6c5c47e83323186e77d86dc43253972"
+    },
+    {
+      "path": "supabase/functions/distribute-delivery/index.ts",
+      "sha256": "7fe1e7da6b2e27fbcd10d696169aef10d592d7049257fa0637682dc43a9db2ca"
+    },
+    {
+      "path": "supabase/functions/evolution-whatsapp-webhook/index.ts",
+      "sha256": "1006d6f940bf8ce6ce0271a93205e120e322bac4d17ad885174de60e396ac1de"
+    },
+    {
+      "path": "supabase/functions/financial-balance/index.ts",
+      "sha256": "5edf32d3eb5cc0ac03bb5fe6c24eac24d11300b247321627acb2675e80b6649d"
+    },
+    {
+      "path": "supabase/functions/generate-product-content/index.ts",
+      "sha256": "a892c81bc3a903050320717a52be2ba7782089b22033559b9a4cfeb21360bf5d"
+    },
+    {
+      "path": "supabase/functions/init-storage/index.ts",
+      "sha256": "7b56bbeccda34e4b2f098136b9d0da46e1ff8fc8b3f713aa5fb8e3e35ac7a622"
+    },
+    {
+      "path": "supabase/functions/integration-hub/index.ts",
+      "sha256": "d4d6f2eb6e0b306b3276e256ab947434c82ec38473d014fbfebbbb93fad28de1"
+    },
+    {
+      "path": "supabase/functions/integration-identity/index.ts",
+      "sha256": "f4b1e93956d806d11acd8ae922aba1f0263bd1ac4c11de2c72a37b4448b97ef7"
+    },
+    {
+      "path": "supabase/functions/lookup-cnpj/index.ts",
+      "sha256": "80b6c264dc74834b9b035da49e98a801cb09606e1d63f4d73ff3896420505df0"
+    },
+    {
+      "path": "supabase/functions/manage-abacatepay-subaccount/index.ts",
+      "sha256": "8dabe37ee46f539246b76f76c95268e75c2aff91fd0a2a52682f80d4e4b85791"
+    },
+    {
+      "path": "supabase/functions/manage-access/index.ts",
+      "sha256": "673c184b1a427f54a22395511840208c7842f40e20e138b59c0bbf6e5f3c9cb6"
+    },
+    {
+      "path": "supabase/functions/manage-saved-cards/index.ts",
+      "sha256": "e493fd35c59fe0523ea2dc06495695d25c36ab9d6474e2e3dcfddec54d105cfe"
+    },
+    {
+      "path": "supabase/functions/manage-staff/index.ts",
+      "sha256": "0385862c2c6828782cbd074c698bb02baa31af05b1e27fee4d1ed6f5d7f9f903"
+    },
+    {
+      "path": "supabase/functions/manage-withdrawal/index.ts",
+      "sha256": "547897ae04a94607cd202b153df74ccc47add24fc03e955c5325c51aa5011c2b"
+    },
+    {
+      "path": "supabase/functions/media-upload/index.ts",
+      "sha256": "32ec47918bc5e185d883095728b87be59cdf894217986ba2893389ba906a24bd"
+    },
+    {
+      "path": "supabase/functions/plan-collected-route/index.ts",
+      "sha256": "455b6a5da62774268b5f62e9d531da9a03773b3c780951ab55b5f05a2131b8c8"
+    },
+    {
+      "path": "supabase/functions/plan-collected-route/road-plan.ts",
+      "sha256": "9c1845da70a150714cef607d49209a017fd0d70653ae2abb53e99ded84b35c29"
+    },
+    {
+      "path": "supabase/functions/process-abacatepay-withdrawal/index.ts",
+      "sha256": "36b16f2b7137c82164d9b588bfc80a4537563babf8f06d6687ab563eda78abce"
+    },
+    {
+      "path": "supabase/functions/process-withdrawal/index.ts",
+      "sha256": "00a22d2a803d5e5175a5b41b906f766ab332b2312ab0bb8a69e5a33285c2856a"
+    },
+    {
+      "path": "supabase/functions/public-api/index.ts",
+      "sha256": "320721a169b04a33e4622b0561f3c20e99e638e98207938858af0241eebe5738"
+    },
+    {
+      "path": "supabase/functions/quote-delivery/index.ts",
+      "sha256": "312007c378523918d70346b0b23932af2a7f196e596dbff9456df9b5a3ad8abf"
+    },
+    {
+      "path": "supabase/functions/reconcile-abacatepay-payment/index.ts",
+      "sha256": "df48cc55685bfbfc8a2022003164e96bed506e361edac18e435631cb2c5b878e"
+    },
+    {
+      "path": "supabase/functions/reconcile-central-withdrawal/index.ts",
+      "sha256": "55fce5554f82cfe456e2554551db4a29e459e33ced8008417c0bbe1306114425"
+    },
+    {
+      "path": "supabase/functions/reconcile-payment/index.ts",
+      "sha256": "42d2126aafad8cf160b2f9618ca4fb4f15f7295c0f938e3d3a9b51c02287846c"
+    },
+    {
+      "path": "supabase/functions/reconcile-splits/index.ts",
+      "sha256": "d7d9960a72d6bee750013ee9fad2d47ac7cf9e35b086f0a7b5d5f8be0b3b9cfc"
+    },
+    {
+      "path": "supabase/functions/request-withdrawal/index.ts",
+      "sha256": "67d7fac16d2154ff0299771c88c84ca4cc65af4eacfbef8c91aa85931c5811cb"
+    },
+    {
+      "path": "supabase/functions/send-fcm-notification/index.ts",
+      "sha256": "7868a330f26c02531f4d5f3ae1e6351a14f7f252c1619ed54aa37f9f86138225"
+    },
+    {
+      "path": "supabase/functions/send-push-notification/index.ts",
+      "sha256": "32c49e175a3d837958dfbe562f253120022decd00e01ba844bfb7aa63a0fdb8c"
+    },
+    {
+      "path": "supabase/functions/track-session/index.ts",
+      "sha256": "76f151bc6ef19bf8ea7ddebafa0ebbc410ee8ca337d73e66d9c675730390c04d"
+    },
+    {
+      "path": "supabase/functions/universal-catalog/index.ts",
+      "sha256": "da8f7e8e4ab06d674b1b8fb66c6e2f1098a518d2ecfaf7b734116d99cdbcb53f"
+    },
+    {
+      "path": "supabase/functions/whatsapp-automations/index.ts",
+      "sha256": "2fcd08e5665a77bd31c6bbaa85e3a8cf4419daaba61f2a5113faaf58421b1cf5"
+    },
+    {
+      "path": "supabase/functions/whatsapp/index.ts",
+      "sha256": "07d53ed31882479b8888346299adef2ed5ce80e0ff80146cd1bb4bdd0b04261a"
+    },
+    {
+      "path": "supabase/manual/20261117_activate_customer_order_codes.sql",
+      "sha256": "e5749fe836e2ef05e115a784e494989c980d5531fc698ab89b15e2f0f7c7cd55"
+    },
+    {
+      "path": "supabase/manual/developer_api/setup_webhook_dispatch.sql",
+      "sha256": "5a34fa451042200553d468344f5d430d112f94729230ea52e0dda78ee96034b5"
+    },
+    {
+      "path": "supabase/manual/n8n/disable_supabase_whatsapp_cron.sql",
+      "sha256": "c4bca26bcde9a2205cead57697acf198aa2840fe903c7cf89e308dd47478e7a8"
+    },
+    {
+      "path": "supabase/manual/recovery/01_pause_whatsapp_cron.sql",
+      "sha256": "39b107151294288251c95cf1c06df04d5b51c05714ec27d3672f0423ea320051"
+    },
+    {
+      "path": "supabase/migrations/20240101000000_add_courier_status.sql",
+      "sha256": "302ee179c51575545ee87fbe1eecf913351ff7bec05fe56d1afe9f1c6adcc85d"
+    },
+    {
+      "path": "supabase/migrations/20250101000000_create_notifications.sql",
+      "sha256": "0fe4cea2c381852c47b3f3745b30304821d9589586692023ca5ef6eee4c5e60c"
+    },
+    {
+      "path": "supabase/migrations/20250102000000_create_push_tables.sql",
+      "sha256": "2fc69d7d88a1e3b1c37c8ca659cde44e49ceea6cf8ca93b53f69757dbe03628f"
+    },
+    {
+      "path": "supabase/migrations/20250103000000_create_cities.sql",
+      "sha256": "c3fb7c1f1721ec731a6e5a21139337b3251e782ba3c50093b78d3fb350006133"
+    },
+    {
+      "path": "supabase/migrations/20250104000000_create_coupons.sql",
+      "sha256": "79cfba50530615414e155c0aeee3e239dca77c661a5813dd5eed8702fb62c1a6"
+    },
+    {
+      "path": "supabase/migrations/20250105000000_create_messages.sql",
+      "sha256": "8c29f623f2628785eb218d2549bb0d3f17495a24bbc35a8da43417e760eb961a"
+    },
+    {
+      "path": "supabase/migrations/20250106000000_create_system_logs.sql",
+      "sha256": "170bdadab8e5ede92c81dcca3de55e2ac499cd6697b6d2c7d04456780d41733d"
+    },
+    {
+      "path": "supabase/migrations/20250107000000_create_system_event_logs.sql",
+      "sha256": "ac4a28cadb2b2abb5bec7025657c545405a51eff71d866c1b317126530a6a350"
+    },
+    {
+      "path": "supabase/migrations/20250108000000_create_transactions.sql",
+      "sha256": "ce835550bb113241267010cac17a366eef4bd66abd9be642a72e008d0f598c0c"
+    },
+    {
+      "path": "supabase/migrations/20250109000000_add_users_rls.sql",
+      "sha256": "2b29fd58488ad6364daaba3a3b9333b770397044ed35e16819e6271564dd0740"
+    },
+    {
+      "path": "supabase/migrations/20250110000000_fix_users_rls.sql",
+      "sha256": "8387ddb633865485a37a09d8c791fe6df77b5c9f7596b179dc7cf16cb3656c0e"
+    },
+    {
+      "path": "supabase/migrations/20250111000000_add_company_fields.sql",
+      "sha256": "3b27b51b03fcd7adbcd1cd2dc6449de09e91c19f617aa85b5df42d751f354388"
+    },
+    {
+      "path": "supabase/migrations/20250112000000_add_courier_fields.sql",
+      "sha256": "d9571fd600b49e08a4fda6afafd47b950d941aa277d5e4ba83117e3cd58eab59"
+    },
+    {
+      "path": "supabase/migrations/20250116000000_platform_init.sql",
+      "sha256": "75b92a395010015288e4632cf7f4bbc356caff372e6ddb3fc30cc4f75ff127d8"
+    },
+    {
+      "path": "supabase/migrations/20250118000000_chat_system.sql",
+      "sha256": "e7686653cf1cfaa6a434a863859df09f050b3edf6e1cbf6461807bbeea4fd762"
+    },
+    {
+      "path": "supabase/migrations/20250120000000_missing_core_schema.sql",
+      "sha256": "6e1b2bc6740a4f7c31d20580bde5eeaa2d65144b7aaf6bf8b51ec6281687d32f"
+    },
+    {
+      "path": "supabase/migrations/20250121000000_financial_functions.sql",
+      "sha256": "9ef903f70903c2b5e3b8d86912c4f7cd413f444e655023a01e2e244296d5c89a"
+    },
+    {
+      "path": "supabase/migrations/20250122000000_rls_hardening.sql",
+      "sha256": "4803e4d9d38d81bb4b34788f574e829de6a15832c65565c155f4ed2f5e9a8b18"
+    },
+    {
+      "path": "supabase/migrations/20250123000000_delivery_code_protection.sql",
+      "sha256": "1adbc71108b6871197bf60cb890cd460e3bcc15898c3f962ae4f03cb5c099d8c"
+    },
+    {
+      "path": "supabase/migrations/20250124000000_courier_status_split.sql",
+      "sha256": "3caa619c1faf41385a80bb252d26932c499f5336916f8d4eb1ca2fd396f0affd"
+    },
+    {
+      "path": "supabase/migrations/20260915195044_fix_data_api_permissions.sql",
+      "sha256": "2d192558780bb3dfbd1e412a1afb63428d152f0eeafeed4e5fdea81fbda333ef"
+    },
+    {
+      "path": "supabase/migrations/20260916122433_delivery_pricing_and_access.sql",
+      "sha256": "48e1d72db5f5f1fbdda03c3f5bdb1eccb03f6f79d540d5ba87c6c2dbd36cf8a9"
+    },
+    {
+      "path": "supabase/migrations/20260916172455_support_between_roles.sql",
+      "sha256": "c6e117ca87083450d57ae03588ac28acd72a9656389eccc1278bb3182431904f"
+    },
+    {
+      "path": "supabase/migrations/20260921132453_city_operations_and_on_demand_logistics.sql",
+      "sha256": "affb9592f4c64b5672854be249eb3847b3c8abf4c32917f4d7ebdc0be590964c"
+    },
+    {
+      "path": "supabase/migrations/20260921135518_fix_order_detail_column_grants.sql",
+      "sha256": "7dac904f6f7beaa305e16c072f91ca63f375df00dfbded039cc5ffebc5f0f179"
+    },
+    {
+      "path": "supabase/migrations/20260921140429_enable_cancel_order_function.sql",
+      "sha256": "614da3e01913eeec4174e65d639f6dfbe1ace9f327b40b4c644d6edb68c5335b"
+    },
+    {
+      "path": "supabase/migrations/20260921150000_asaas_financial_infrastructure.sql",
+      "sha256": "674caaf2f8c75a9ffd1e69d5d696f198b22e88b9e22cfea1b72028ce2f4f5e92"
+    },
+    {
+      "path": "supabase/migrations/20260921174000_harden_financial_data_api_grants.sql",
+      "sha256": "6ec78f53ff70d6210a488aef58926fafd8e3cfc145af77568c3c0e54fdc1510a"
+    },
+    {
+      "path": "supabase/migrations/20260921180000_withdrawal_authorization_webhook.sql",
+      "sha256": "e2fc7b0b2c60a1dd313cdb07aed0a248c2a34850471fece498330b5126228de4"
+    },
+    {
+      "path": "supabase/migrations/20260921190000_registration_review_and_withdrawal_limits.sql",
+      "sha256": "6f2dfeff584d9913f45235e511d56ce773cce70abde92651c331d91a7c9c0dff"
+    },
+    {
+      "path": "supabase/migrations/20260921200000_principal_admin_and_staff_rbac.sql",
+      "sha256": "7e36c8413b4df72865759205c9b9d652ed59a4faad56a1fd3ec2ec8ae714972c"
+    },
+    {
+      "path": "supabase/migrations/20260922010000_cpf_unique_per_modality.sql",
+      "sha256": "57adee104ee63d07716bc00afa45fb65eaeb9f17528d413b1886e03ac692def4"
+    },
+    {
+      "path": "supabase/migrations/20260922125810_configurable_catalog_products_and_services.sql",
+      "sha256": "fc4b6b06bc99e760102439fed29352a3338e662ed9cade5584255c46a5d06ded"
+    },
+    {
+      "path": "supabase/migrations/20260922130437_enrich_demo_catalog_options.sql",
+      "sha256": "e439f03341d4d9dfe75215a78d62724fc77afc428e54c44a253aec0a178c6fd3"
+    },
+    {
+      "path": "supabase/migrations/20260922130845_precise_logistics_courier_ranking.sql",
+      "sha256": "4114851fcbd97122aa11e25e88061cfafb43365c7d2846b9cab114b6b412236c"
+    },
+    {
+      "path": "supabase/migrations/20260922131943_service_fulfillment_without_courier.sql",
+      "sha256": "71f7680e40115ff6ffafa575d20d75f92fa230482134ef8944adbff59c6176ff"
+    },
+    {
+      "path": "supabase/migrations/20260922193000_fix_orders_fulfillment_column_grants.sql",
+      "sha256": "2256ec31b242f31e940cec939b942efd5ce3e23ed6434fdedd5c3e6b8911dd89"
+    },
+    {
+      "path": "supabase/migrations/20260923122814_fix_pickup_claim_flow.sql",
+      "sha256": "92d054bd772d2b5109f918dec69529fc727117a0b5ef727acfb3da99babeb322"
+    },
+    {
+      "path": "supabase/migrations/20260923130149_courier_active_delivery_read.sql",
+      "sha256": "ead28ebf87a229a64bbcecd94e5999beeb1148e20944707af5c58adb161f5655"
+    },
+    {
+      "path": "supabase/migrations/20260923131828_add_order_delivery_coordinates.sql",
+      "sha256": "e8111eca8b9d9a38c0925c96c42dae77010f7a30751179caec95a9e253721a63"
+    },
+    {
+      "path": "supabase/migrations/20260923135545_asaas_wallet_split_configuration.sql",
+      "sha256": "8aef0cc228e03e20814a84a37ea73c5a98e870d495ff59cd4f890170415e6472"
+    },
+    {
+      "path": "supabase/migrations/20260923141042_asaas_subaccounts_secure_storage.sql",
+      "sha256": "3e495e5c22516624fe13e9808dcebbdfc20d1cb2bd51110ccefdd479842aa60c"
+    },
+    {
+      "path": "supabase/migrations/20260923142603_company_delivery_payer_and_subaccount_requirements.sql",
+      "sha256": "674639f835ea28b682ca5ce4c7031521d9b3ada657d9b1747c9c7a657a5dee41"
+    },
+    {
+      "path": "supabase/migrations/20260923143909_notifications_admin_insert_policy.sql",
+      "sha256": "c7a629881de62318d9ee338985367c7db5cf3fc7cd1d9c6addd0b93414ca1363"
+    },
+    {
+      "path": "supabase/migrations/20260923175610_persist_registration_address_fields.sql",
+      "sha256": "0d965c67984223d889bf88af2b0e02352fd519a140debeead230a5ba03b7b03b"
+    },
+    {
+      "path": "supabase/migrations/20260923183531_persist_company_cnpj_at_signup.sql",
+      "sha256": "9c33d51367f868610fb50329e7ac547276438bc286cd198a31048651fed8dae6"
+    },
+    {
+      "path": "supabase/migrations/20260923184127_service_appointment_scheduling.sql",
+      "sha256": "776f7f97756a952c141b195a0ed7410c04963aed61411e19eafaa98fcccf57df"
+    },
+    {
+      "path": "supabase/migrations/20260923184641_fix_service_appointment_validation_trigger.sql",
+      "sha256": "324e533dfee046c04c31c18f9ec46ec802b8c23c78dc0f8ef3566998e1654d79"
+    },
+    {
+      "path": "supabase/migrations/20260923184800_exclude_legacy_services_from_schedule_conflicts.sql",
+      "sha256": "c0d298b4d8b6f14443e7d3d0580c37f3a35e507bb975c3463405d69042eae78a"
+    },
+    {
+      "path": "supabase/migrations/20260923195500_fix_service_order_detail_grants.sql",
+      "sha256": "fdb773d27032b83c6f92756e94d035d5074982a107edf4e4d803a32f9b411704"
+    },
+    {
+      "path": "supabase/migrations/20260925120000_net_value_safe_payment_allocations.sql",
+      "sha256": "046da5cd20ad1ebb42e5f3a633ad0d6e1b137752457f7515b79dbed0adf05548"
+    },
+    {
+      "path": "supabase/migrations/20260925143000_remove_legacy_platform_fee_trigger.sql",
+      "sha256": "f4c336421a6406554a0458829e039a2fbf1539b213988b09031e93d5056f559f"
+    },
+    {
+      "path": "supabase/migrations/20260925150000_performance_cleanup.sql",
+      "sha256": "2a487c880c7079e8347a0597283586534164278027940a69dd769e196341f313"
+    },
+    {
+      "path": "supabase/migrations/20260928000000_asaas_source_of_truth_and_km_pricing.sql",
+      "sha256": "a30effdd77ec71faec62c7ee300af2ece2adcf4eaea1a55c7165e0ce0947c9a8"
+    },
+    {
+      "path": "supabase/migrations/20260928120000_split_events_reconciliation_city_liquidity.sql",
+      "sha256": "8feb95eb77dc16407a5b0bb2d377b6b48784f3bcdbf4ef751b46878c402f5870"
+    },
+    {
+      "path": "supabase/migrations/20260929134012_audible_order_notifications.sql",
+      "sha256": "8104bdcf20503f0c8bc4a093132b8f6e77eebd63badb8ff3f74ff222035fd609"
+    },
+    {
+      "path": "supabase/migrations/20261006090000_payment_split_financial_guard.sql",
+      "sha256": "ec8075d97475b2a476dbe18e5f66195207cbdd3a241bb8cc46dbc165b0ea6648"
+    },
+    {
+      "path": "supabase/migrations/20261013090000_company_media_storage.sql",
+      "sha256": "7cf4ae5ee22c54122e46e67aa9c7331bbe8b5d48aff218d44efdaff92eeb1562"
+    },
+    {
+      "path": "supabase/migrations/20261019174408_advance_orders_resilience_security.sql",
+      "sha256": "efaa04f4da622ff95f346e64d0c0dc1e8ac37c54d4b547489e895f968761dac0"
+    },
+    {
+      "path": "supabase/migrations/20261023131452_guard_signup_privileged_roles.sql",
+      "sha256": "8551ab148e140ccc1d0d7a0f21ab27605eff88c9030507b03b6b00c3896d1238"
+    },
+    {
+      "path": "supabase/migrations/20261023140510_delegated_access_sales_portal.sql",
+      "sha256": "d6ca824d76f08bf281b88106eda69696f06feb19ccf2f55eb83df6f134a950e1"
+    },
+    {
+      "path": "supabase/migrations/20261026125629_internal_whatsapp_crm.sql",
+      "sha256": "4a23c00ff961fdbecb468995fd7be86f5c58637e01792428fc0da95f224c12ca"
+    },
+    {
+      "path": "supabase/migrations/20261026140352_staff_invitation_password_profiles_whatsapp_sender.sql",
+      "sha256": "dca52829211bfe55f1891c09b960d20345141f36847865c427f0f8f27ce9f734"
+    },
+    {
+      "path": "supabase/migrations/20261026142426_whatsapp_crm_automations_kanban_mobile.sql",
+      "sha256": "bdacb6daa00485cb9c800c496cc73171e68999b56b2d2982b7dc134ebe73983f"
+    },
+    {
+      "path": "supabase/migrations/20261026143138_whatsapp_crm_advisor_indexes.sql",
+      "sha256": "34fa221fad9d2ba19ac92d82b706f8809961f93f18fe25e86d569e87ea1bb8ce"
+    },
+    {
+      "path": "supabase/migrations/20261026145421_whatsapp_governance_ai_automations.sql",
+      "sha256": "4dea2cc393d2aea2faf7878488f59485fb97cba4f8741a15b26b93e4d115fa8e"
+    },
+    {
+      "path": "supabase/migrations/20261026150600_whatsapp_automation_cron_repair.sql",
+      "sha256": "92561fbd9ed7b3f2811127d199fb1c6eb89a61fa652faeeeeffd50fc36d2830e"
+    },
+    {
+      "path": "supabase/migrations/20261027000000_io_overload_hotfix.sql",
+      "sha256": "1bc130234686efa9891f247db3060023d78119c83e1242d9b9cbc5b88bbb3a95"
+    },
+    {
+      "path": "supabase/migrations/20261027000100_io_indexes_concurrently.sql",
+      "sha256": "eda594471c2a3a64511410256c3ff78171fd6a777d14b53bde41f3a98e5bc1ea"
+    },
+    {
+      "path": "supabase/migrations/20261027150909_io_overload_hotfix.sql",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "supabase/migrations/20261027171650_whatsapp_finalize_manual_kanban.sql",
+      "sha256": "fcb74202b6277c4d1dbb43300798f0a6dc517a5b0cfe3494861141eb785d9b05"
+    },
+    {
+      "path": "supabase/migrations/20261027180000_whatsapp_prospecting_call_center.sql",
+      "sha256": "9f3d5831e7c124e0683d87e2795a27985352bc45bc7b3ac802f90d7328f2ee92"
+    },
+    {
+      "path": "supabase/migrations/20261027190000_prospecting_atomic_claim.sql",
+      "sha256": "e33035a3119d60c9779656894024a198ac89a5a272975b3952f5f2c4eee38471"
+    },
+    {
+      "path": "supabase/migrations/20261027200000_prospect_delete_approval.sql",
+      "sha256": "c4ab005bb98a393b0bf6988b3bbc6dfe90424a9ac054fdf38b31b5e6dbb2639f"
+    },
+    {
+      "path": "supabase/migrations/20261028190000_optional_courier_collection.sql",
+      "sha256": "c9e068bddceea4b705f9ab5fff59007103379f1abb59a3020c8fd3d8c0558ec7"
+    },
+    {
+      "path": "supabase/migrations/20261028201000_cash_card_on_delivery.sql",
+      "sha256": "0e1eefa6d9346fa890ad3852f66d3274c82b22bd72358ef10842956e27f85827"
+    },
+    {
+      "path": "supabase/migrations/20261028212000_cash_change_request.sql",
+      "sha256": "8b9c8d834ba4526bcea3d5285d0d206933466027eb444fa3b6146df286b8a16d"
+    },
+    {
+      "path": "supabase/migrations/20261028223000_payment_method_existing_order.sql",
+      "sha256": "8bed7505b98a0260ece130f7a7ea7adb9171b2a5cb68d49fe057af8d8c3645e7"
+    },
+    {
+      "path": "supabase/migrations/20261029090000_payment_fee_per_transaction.sql",
+      "sha256": "ee64f39a824f48b27974161dc810162c991be4925320a8f1f24771de0b7c0689"
+    },
+    {
+      "path": "supabase/migrations/20261029120000_collection_secret_address_and_batch.sql",
+      "sha256": "105ab5c749862851ad6380eda0b2862f8e2b705f46aa6f0a0c607eda504f0b38"
+    },
+    {
+      "path": "supabase/migrations/20261029150000_direct_messages_notifications.sql",
+      "sha256": "7ea40df8eeea7f9c1213938b2c1b54f326e8bebde761e664abdf183bc010471e"
+    },
+    {
+      "path": "supabase/migrations/20261029170000_unified_store_customer_chat.sql",
+      "sha256": "2a89fcf5039367c2c20be336203ef9f5a987c03f0953092ff7a49b3479d23f4c"
+    },
+    {
+      "path": "supabase/migrations/20261029190000_contextual_notification_titles.sql",
+      "sha256": "0335517763bdd71b3f8d8eeead640a48f793ae5f8fe6d28a94178967e3732eac"
+    },
+    {
+      "path": "supabase/migrations/20261029195500_marketplace_experience.sql",
+      "sha256": "ba197cb521c8178520d7dc3ed54560d40e6cfac423e7406eab66326d9baf2cd9"
+    },
+    {
+      "path": "supabase/migrations/20261029210000_ce_ads_marketplace.sql",
+      "sha256": "8b27b81ae458a67f070cc017d9ad6cda22d29d924fa3be2aa17c78d6f4d5f721"
+    },
+    {
+      "path": "supabase/migrations/20261103115255_harden_private_whatsapp_tables_rls.sql",
+      "sha256": "74bec75375499c1584b9fc6bbe2f509fef50c727e416bb8e06962becb81cc2c8"
+    },
+    {
+      "path": "supabase/migrations/20261103130000_multigateway_routing_foundation.sql",
+      "sha256": "504b05d1704ebf5aee66f1b14f8aad784fab4e9a9e7ea96e7fd75105adc43a27"
+    },
+    {
+      "path": "supabase/migrations/20261104093000_merchant_terms_acceptance.sql",
+      "sha256": "743997856bdc079520dbd5271edd2ad6aed29c3a06da51aa9420bd39b97d9d03"
+    },
+    {
+      "path": "supabase/migrations/20261104133000_merchant_operations_reports_printing.sql",
+      "sha256": "8ae5ea75623d600a306505f58488da7ed88ee3bb25c31c63a78df01bb9ae50c4"
+    },
+    {
+      "path": "supabase/migrations/20261104133100_fix_sales_report_qualified_columns.sql",
+      "sha256": "a726e33093099860762dedd2338667cc45806aea7bca20b86199dc154347f952"
+    },
+    {
+      "path": "supabase/migrations/20261104133200_harden_inventory_trigger_functions.sql",
+      "sha256": "b47908884d53de0c7c0141eb2286d6d09c89047b94b9a445e349502870a9d62a"
+    },
+    {
+      "path": "supabase/migrations/20261104143000_customer_pickup_checkout.sql",
+      "sha256": "6c5075d0a6fbd876946bf6a3d09a46a58b704edfea3ef5d2c94dd5745fdca767"
+    },
+    {
+      "path": "supabase/migrations/20261104143327_payment_delivery_realtime.sql",
+      "sha256": "eb4c4588e1ae5f26e7355c6833d62a8311f696af39422ff50c06c4dc9e8f4738"
+    },
+    {
+      "path": "supabase/migrations/20261104150000_external_delivery_operations.sql",
+      "sha256": "e101d11b6f45f65fb8bb338e7c3e7ba6be10a79e302e1e8f16a1dd1f39bb0099"
+    },
+    {
+      "path": "supabase/migrations/20261104180859_product_ai_content.sql",
+      "sha256": "b492df39c0087affc2f957ab96a1f04660c6e5198c9f85185e9dd3aa8da7be20"
+    },
+    {
+      "path": "supabase/migrations/20261104182215_financial_frontend_hardening.sql",
+      "sha256": "acd00b8babe4c435b935987b3dab7a5c561a96f9e2eb749213cd4493b0223858"
+    },
+    {
+      "path": "supabase/migrations/20261104183854_revoke_legacy_financial_rpcs.sql",
+      "sha256": "2ecb43763753fe6f8e10c2985d5bf9330dc952eea0f1697fc4681096d5554ed6"
+    },
+    {
+      "path": "supabase/migrations/20261105175618_store_payment_platform_custody.sql",
+      "sha256": "22a6c45578311fa14505219a954707455a52ea5196821774c21960961a6a8abe"
+    },
+    {
+      "path": "supabase/migrations/20261106100000_developer_api_platform.sql",
+      "sha256": "299d0aeb10b317176c4bed2f784a1bfb9da5cb92c229648c82697cb54d4a9e81"
+    },
+    {
+      "path": "supabase/migrations/20261106140932_external_integration_hub.sql",
+      "sha256": "1294de35d3e6a56774b8018dd1c412e0dff1e2fd5206b170e353a729fb09ccde"
+    },
+    {
+      "path": "supabase/migrations/20261106141337_cidade_express_oauth_bridge.sql",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "supabase/migrations/20261106184933_notification_delivery_reliability.sql",
+      "sha256": "5534d5c35f7598e888730a74fc864cccbacae87062db6fa11086dcfd3ce8fbfa"
+    },
+    {
+      "path": "supabase/migrations/20261106191227_chat_attachments.sql",
+      "sha256": "d1ab79c96337f8c59f8f7a23d6fd3e86fb57922f3252e81025db0b1db763c548"
+    },
+    {
+      "path": "supabase/migrations/20261107153122_intelligent_image_system.sql",
+      "sha256": "fc52cf409af6262cc85bcd7eae7a7431d75e93802dd73e52feeb2b0f31a80007"
+    },
+    {
+      "path": "supabase/migrations/20261109114901_comzyra_api_subscription_entitlement.sql",
+      "sha256": "4bed0a317f4da4b0b9f16971607d9295b27f392b7f4487a957865115e79500ab"
+    },
+    {
+      "path": "supabase/migrations/20261109153000_saved_payment_tokens.sql",
+      "sha256": "b0d065fce0ef7b823570ab88500acdef1acf6a986599c6eea3e4b827ee39c730"
+    },
+    {
+      "path": "supabase/migrations/20261110130500_courier_withdrawal_minimum.sql",
+      "sha256": "2ae49e8fb27a5ca808457f06b69cff87dad40a55913a57259776148751d01aee"
+    },
+    {
+      "path": "supabase/migrations/20261110154000_comzyra_product_links.sql",
+      "sha256": "123085ec613c103c26b5dc0edd179250819e5d76a35d04a73006de3780a6711f"
+    },
+    {
+      "path": "supabase/migrations/20261110162500_comzyra_addon_links_marmita_checkout.sql",
+      "sha256": "318d403dc34deff79aad9f386946eebdedb83a4129ae40e1a28726b5b1239fee"
+    },
+    {
+      "path": "supabase/migrations/20261110172500_checkout_service_fee_final_10_percent.sql",
+      "sha256": "53f49e5daf241ee4705f34ce7bc0025640a9dfa0ae7646489943cceafaeda734"
+    },
+    {
+      "path": "supabase/migrations/20261110191000_food_manual_availability.sql",
+      "sha256": "4e83c64521a27231ecd0660f1e462600df35ec11f57f744ef4678a81c0509735"
+    },
+    {
+      "path": "supabase/migrations/20261110201500_comzyra_marmita_limites_por_grupo.sql",
+      "sha256": "21f62524f034a7f6c79b68b2c25be3319ace6231a23842b17eade3d0b2139436"
+    },
+    {
+      "path": "supabase/migrations/20261110211500_marmita_gg_proteina_repetida.sql",
+      "sha256": "4053c2709fd49850e7cac37bddee3c6056c005a44fff0ae5bc8e129cbca03c4b"
+    },
+    {
+      "path": "supabase/migrations/20261111131500_ce_abacatepay_payment_intents.sql",
+      "sha256": "df422482cd9c265190635dd198b43efb84744bd717314beb220b47fb8bd7a883"
+    },
+    {
+      "path": "supabase/migrations/20261111170000_ce_print_claim_recovery.sql",
+      "sha256": "33cb80a069dac39d3377ac24c9a7ad5b85d02f274a0da6443027f3ddb7cffb72"
+    },
+    {
+      "path": "supabase/migrations/20261111195638_ce_pickup_code_on_payment_and_receipt_20261111.sql",
+      "sha256": "aa83638ea588063fc4b3ab29570a71be8821ffc262a847164ee53fa0d7132574"
+    },
+    {
+      "path": "supabase/migrations/20261111200100_ce_orders_restrict_secret_codes_preserve_kanban_20261111.sql",
+      "sha256": "8f41f96bd3a6dbda92e762853520145d3b41baf2f764d6e2b5d1d93d7e983486"
+    },
+    {
+      "path": "supabase/migrations/20261111211520_ce_abacate_platform_commission_quotes_v2_20261111.sql",
+      "sha256": "df92ba98df28c57c15252f99d0bf9ca9372f550ddbc66932b3eb7018053f08cc"
+    },
+    {
+      "path": "supabase/migrations/20261111211712_ce_advance_order_opening_guard_and_alert_schedule_20261111.sql",
+      "sha256": "4a8de088e654785c4ae117c44755e0deafe6c89efe1a20194871573bb29598d3"
+    },
+    {
+      "path": "supabase/migrations/20261111212403_ce_require_approved_abacate_courier_subaccount_for_claim_20261111.sql",
+      "sha256": "bd165aaea5b5449035a73247ec681b66f8196740fa668a793d84692dc02013e0"
+    },
+    {
+      "path": "supabase/migrations/20261112110000_centralize_abacate_receipts_wallets_withdrawals.sql",
+      "sha256": "5c069ee979a24e2f8434c93729e060f12d23748c7a09392e0d2b3e05f3367a87"
+    },
+    {
+      "path": "supabase/migrations/20261112113000_centralized_courier_delivery_credit.sql",
+      "sha256": "85a47ecadaa1132f23fa3f494f35f7d3a0a916c8d057752f61d8d6c261b6d15b"
+    },
+    {
+      "path": "supabase/migrations/20261112150000_ce_company_registration_cpf_protected.sql",
+      "sha256": "f000fa1656d7a787263ecc139d5a77f3f944fbb132f313886e4cbb5c9d52ba84"
+    },
+    {
+      "path": "supabase/migrations/20261112150500_ce_quote_payment_fee_pix_fixed_80.sql",
+      "sha256": "cbd0936ee69e6ff0badc3460407385e3e81d51baa74357b8a3e7efa647ca5abf"
+    },
+    {
+      "path": "supabase/migrations/20261112210000_ce_admin_store_settlement_period.sql",
+      "sha256": "f9a091447e10678c08ebef996dcf9538d57186ccf8457390ca8038ed837fc06a"
+    },
+    {
+      "path": "supabase/migrations/20261112211000_ce_central_store_withdrawal_fee_80_cents.sql",
+      "sha256": "a9cd9c9a749f47ab2cc6b84974189aada9832e53714d9b3220e32469fd41853f"
+    },
+    {
+      "path": "supabase/migrations/20261112_ce_platform_central_revenue_admin_readonly.sql",
+      "sha256": "aec01ab185e762e119ed1453f2195b5c77bd16d448fba4548c4fa6aef38352eb"
+    },
+    {
+      "path": "supabase/migrations/20261112_ce_platform_uncredited_liabilities.sql",
+      "sha256": "85499596175b5189e00e90d94c0d64f5412a57a3e447c1214c96cd186120a9aa"
+    },
+    {
+      "path": "supabase/migrations/20261113180500_unified_product_gallery_options.sql",
+      "sha256": "86b80a52d6ee6bbf635397f4b34dc7767150cb819ad91af364693b3b542b8270"
+    },
+    {
+      "path": "supabase/migrations/20261113190000_variant_inventory_checkout.sql",
+      "sha256": "be7b11b61ef0dda0e1ff7e493373b5b7586e84561cbaef17ddcf76d201fca615"
+    },
+    {
+      "path": "supabase/migrations/20261113191000_variant_editor_safe_ids.sql",
+      "sha256": "4b8b6696e88a7fed4ec9ba832da77a1bc244e502b8b8dce30ff1d6e2c38d66ee"
+    },
+    {
+      "path": "supabase/migrations/20261113192000_variant_checkout_canonical_and_immutable.sql",
+      "sha256": "51a10970ad4a45f50380b31591299734afec8d0af112b03b6696e06c317159b6"
+    },
+    {
+      "path": "supabase/migrations/20261113235500_support_store_profile_and_superadmin_deletion.sql",
+      "sha256": "dc845007810048461937d048264c2c3f4a009c48c621080c5f33c08d20cb6d6d"
+    },
+    {
+      "path": "supabase/migrations/20261116090000_developer_product_import_links.sql",
+      "sha256": "6acbebec96e5002d93c05e50f8328ba167613019629f49bd93a8a575ea5e49c2"
+    },
+    {
+      "path": "supabase/migrations/20261117120000_store_owned_delivery.sql",
+      "sha256": "2102599b3d9042e0f1df814507f2feb44a443947f7111f5069857737e2f472a1"
+    },
+    {
+      "path": "supabase/migrations/20261117153000_customer_order_codes.sql",
+      "sha256": "32876c889bcfd6c7f0acf82537a0cccfef79cd684b0b426e4acb9fcc8e89e9ae"
+    },
+    {
+      "path": "supabase/migrations/20261123120000_comzyra_integration_access_source.sql",
+      "sha256": "7776d6dc3a699081e70be7660dd80fe71561c08898ce5fd8ef032ab918555d69"
+    },
+    {
+      "path": "supabase/migrations/20261123130000_customer_campaigns.sql",
+      "sha256": "b4974bad54219c009af28f22c4f6e60b22a526870b9fa11b8b2a07a25d5e46d6"
+    },
+    {
+      "path": "supabase/migrations/20261123140000_align_business_categories.sql",
+      "sha256": "44ff4075f9295305650ea0fe2d6018159a4fd7b1a4dce8138c90b195071c6c4c"
+    },
+    {
+      "path": "supabase/migrations/20261123140100_validate_business_categories.sql",
+      "sha256": "3260d94debb5430464316fb45d34e9a7e702a3eda36a62bb6fcf050190b6ecaa"
+    },
+    {
+      "path": "supabase/migrations/20261123164320_restrict_public_catalog.sql",
+      "sha256": "4c6b0e23493a1718532142966f0be14e170921d0ee0d9768b7c7c156979c811d"
+    },
+    {
+      "path": "supabase/migrations/20261123172658_harden_participant_privacy_and_collection.sql",
+      "sha256": "dd5992a0b12063825495f3f356cedfdbe7bf1abcbe3933952b83f0337f2d79f1"
+    },
+    {
+      "path": "supabase/migrations/20261123173112_finalize_actor_write_guards.sql",
+      "sha256": "8712d2486a38c08e235b0cc2bb4e0586ae92e6be99db47a43173e84fb3f02908"
+    },
+    {
+      "path": "supabase/migrations/20261123173653_unify_pickup_receipt_proof_and_actor_audit.sql",
+      "sha256": "5662e581870093c57bca5de52522c487d1ee7105ba2bbc1d5745f05aa64f0bb2"
+    },
+    {
+      "path": "supabase/migrations/20261123174818_restore_customer_birth_date_delivery_code.sql",
+      "sha256": "590628f31ad34a9dcfe687380a9d917f88746dea63e1ec3a4f4556f6debdbb09"
+    },
+    {
+      "path": "supabase/migrations/20261126180744_product_image_batches.sql",
+      "sha256": "ad67258c9230a124e036c286d49d51948c4768f453901fcdb378aeaf6a940aa3"
+    },
+    {
+      "path": "tailwind.config.ts",
+      "sha256": "ee687d00f4379aee3cf3655d80208ab1ca9af5268061414a11fda646afc8ec61"
+    },
+    {
+      "path": "tests/universal-catalog-cors.test.ts",
+      "sha256": "596ed0d2b2444b4d2763ac864204576134de5324e2b53f9dbee74c3da9f04c89"
+    },
+    {
+      "path": "tsconfig.app.json",
+      "sha256": "b25745250117aade23692dffeface26ceb79831b8021489f3ba68c18463c1890"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "406e63e666958bb699aae6562e561a0cec963ee3dfe771c644ace7d97304974f"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "sha256": "a96b9ba5e40d95b92adf56431fdf9cbe25b5c2557621f0666615bff6889dfc50"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "c861bc8b3e1b07d2f54e0ba387cf514376cd56f96ec9545c3b7ad9590e9f6495"
+    }
+  ]
+}

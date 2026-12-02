@@ -1,0 +1,28 @@
+Options -Indexes -MultiViews
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Canonical public origin. Local previews do not match these hosts.
+RewriteCond %{HTTP_HOST} ^(cidadeexpress\.com\.br|ce\.idenweb\.com\.br)$ [NC]
+RewriteRule ^ https://www.cidadeexpress.com.br%{REQUEST_URI} [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^www\.cidadeexpress\.com\.br$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://www.cidadeexpress.com.br%{REQUEST_URI} [R=301,L,NE]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+<FilesMatch "^(index\.html|config\.js)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+<FilesMatch "\.(mp4|vtt|svg|webp)$">
+Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
+</IfModule>
+<IfModule mod_mime.c>
+AddType video/mp4 .mp4
+AddType text/vtt .vtt
+</IfModule>
